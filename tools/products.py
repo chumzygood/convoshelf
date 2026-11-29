@@ -98,7 +98,7 @@ idx = re.sub(r"<!--vid-->.*?<!--/vid-->", "", idx, flags=re.S).replace('<img cla
 open(ROOT + "/index.html", "w").write(idx)
 for f, t in [("faq.html", "ConvoShelf FAQ"), ("compare.html", "ConvoShelf compared")]:
     s2 = open(ROOT + "/" + f).read()
-    blk = '<!--seo--><meta property=og:type content=website><meta property=og:title content="' + t + '"><meta property=og:url content="' + BASE + f + '"><meta property=og:image content="' + BASE + 'og.jpg"><meta name=twitter:card content=summary_large_image><meta name=twitter:image content="' + BASE + 'og-2026-11-29.jpg"><!--/seo-->'
+    blk = '<!--seo--><meta property=og:type content=website><meta property=og:title content="' + t + '"><meta property=og:url content="' + BASE + f + '"><meta property=og:image content="' + BASE + 'og-2026-11-29.jpg"><meta name=twitter:card content=summary_large_image><meta name=twitter:image content="' + BASE + 'og-2026-11-29.jpg"><!--/seo-->'
     s2 = re.sub(r"<!--seo-->.*?<!--/seo-->", "", s2, flags=re.S).replace("</head>", blk + "</head>", 1)
     open(ROOT + "/" + f, "w").write(s2)
 # Sitemap
