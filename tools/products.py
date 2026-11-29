@@ -7,7 +7,7 @@ TODAY = datetime.date.today().isoformat()
 E = html.escape
 P = [
  dict(slug="x-bookmarks", name="X Bookmarks Shelf", tag="xbookmarks", color="#0f172a", acc="#38bdf8",
-  title="X Bookmarks Shelf: search, folders and export for X (Twitter) bookmarks",
+  title="Search & Organize X (Twitter) Bookmarks Without Premium",
   desc="Search your X bookmarks, sort them into folders, and export them to Markdown, CSV or JSON. Keeps posts that get deleted. Local only, free plan, Pro $4.99 once.",
   h1="Search and sort your X bookmarks.",
   lead="X lets you bookmark a post but gives you no search, and bookmark folders need Premium. X Bookmarks Shelf saves each bookmark you scroll past into a library in your browser, with folders, tags and full-text search.",
