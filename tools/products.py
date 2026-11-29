@@ -86,19 +86,19 @@ idx = idx.replace('<a href="faq.html">FAQ</a></nav>', '<a href="faq.html">FAQ</a
 open(ROOT + "/index.html", "w").write(idx)
 # ConvoShelf home + faq/compare SEO: OG/Twitter cards, schema, demo video (idempotent, between markers)
 FAQS = [("Where are my chats stored?", "In your browser's local storage. ConvoShelf has no account and no server."), ("Which AI sites does ConvoShelf work with?", "ChatGPT (including Projects), Claude, Gemini and Grok."), ("Is Pro a subscription?", "No. Pro is a single $4.99 payment.")]
-seo = '<!--seo--><meta property=og:type content=website><meta property=og:site_name content=ConvoShelf><meta property=og:url content="' + BASE + '"><meta property=og:image:width content=1200><meta property=og:image:height content=630><meta name=twitter:card content=summary_large_image><meta name=twitter:image content="' + BASE + 'og-2026-11.jpg"><meta name=theme-color content="#4f46e5">' + "".join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False) + '</script>' for x in [
+seo = '<!--seo--><meta property=og:type content=website><meta property=og:site_name content=ConvoShelf><meta property=og:url content="' + BASE + '"><meta property=og:image:width content=1200><meta property=og:image:height content=630><meta name=twitter:card content=summary_large_image><meta name=twitter:image content="' + BASE + 'og-2026-11-29.jpg"><meta name=theme-color content="#4f46e5">' + "".join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False) + '</script>' for x in [
   {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ConvoShelf", "applicationCategory": "BrowserApplication", "operatingSystem": "Google Chrome (desktop)", "softwareVersion": "1.0.1", "url": BASE, "description": "Folders, tags, full-text search and export for ChatGPT, Claude, Gemini and Grok chats.", "offers": [{"@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD"}, {"@type": "Offer", "name": "Pro (one-time)", "price": "4.99", "priceCurrency": "USD"}]},
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQS]},
   {"@context": "https://schema.org", "@type": "VideoObject", "name": "ConvoShelf demo", "description": "Folders, search and export across ChatGPT, Claude, Gemini and Grok.", "thumbnailUrl": BASE + "demo-poster.jpg", "contentUrl": BASE + "demo.mp4", "uploadDate": TODAY + "T00:00:00-04:00"}]) + '<!--/seo-->'
 idx = open(ROOT + "/index.html").read()
 idx = re.sub(r"<!--seo-->.*?<!--/seo-->", "", idx, flags=re.S).replace("<style>", seo + "<style>", 1)
-idx = idx.replace('content="https://convoshelf.com/folders-1280x800.png"', 'content="' + BASE + 'og-2026-11.jpg"')
+idx = idx.replace('content="https://convoshelf.com/folders-1280x800.png"', 'content="' + BASE + 'og-2026-11-29.jpg"')
 vid = '<!--vid--><video controls muted playsinline preload=none poster="demo-poster.jpg" width=1280 height=720 style="width:100%;height:auto;border:1px solid #e2e8f0;border-radius:12px;margin:24px 0"><source src="demo.mp4" type="video/mp4"><a href="demo.mp4">Download the demo</a></video><!--/vid-->'
 idx = re.sub(r"<!--vid-->.*?<!--/vid-->", "", idx, flags=re.S).replace('<img class=shot src="folders-1280x800.png"', vid + '<img class=shot src="folders-1280x800.png"', 1)
 open(ROOT + "/index.html", "w").write(idx)
 for f, t in [("faq.html", "ConvoShelf FAQ"), ("compare.html", "ConvoShelf compared")]:
     s2 = open(ROOT + "/" + f).read()
-    blk = '<!--seo--><meta property=og:type content=website><meta property=og:title content="' + t + '"><meta property=og:url content="' + BASE + f + '"><meta property=og:image content="' + BASE + 'og.jpg"><meta name=twitter:card content=summary_large_image><meta name=twitter:image content="' + BASE + 'og-2026-11.jpg"><!--/seo-->'
+    blk = '<!--seo--><meta property=og:type content=website><meta property=og:title content="' + t + '"><meta property=og:url content="' + BASE + f + '"><meta property=og:image content="' + BASE + 'og.jpg"><meta name=twitter:card content=summary_large_image><meta name=twitter:image content="' + BASE + 'og-2026-11-29.jpg"><!--/seo-->'
     s2 = re.sub(r"<!--seo-->.*?<!--/seo-->", "", s2, flags=re.S).replace("</head>", blk + "</head>", 1)
     open(ROOT + "/" + f, "w").write(s2)
 # Sitemap
