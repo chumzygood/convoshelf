@@ -190,8 +190,13 @@ dt{font-weight:700;color:var(--ink);margin-top:1rem}dd{margin:.25rem 0 1.1rem}
 .tile:nth-child(2) .tile-preview{background:linear-gradient(145deg,#deeaf1,#f0f6f7)}
 .tile:nth-child(3) .tile-preview{background:linear-gradient(145deg,#f6e6d9,#fcf6ee)}
 .tile-preview img{border:1px solid #dddbe4;border-radius:9px 9px 0 0;box-shadow:var(--shadow)}
-a:where(:not(.card,.tile,.brand,.button,.cta)){min-inline-size:44px}
-.reading :is(p,li,td,th,dd,.box) a:not(.card,.cta,.button),.band :is(p,td,th) a,.duo section>a,.section-title>a,.availability a{display:inline-block;min-height:44px;padding-block:.55em}
+.bar>nav a,.crumbs a{min-inline-size:44px;justify-content:center}
+.menu summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:.4rem;min-height:44px;padding:.5rem .8rem!important;border:1px solid var(--line);border-radius:10px;font-weight:600}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary::before{content:"\2630" / "";font-size:1rem}
+.duo section>a,.section-title>a{display:inline-block;min-height:44px;padding-block:.55em}
+.bar>.button{white-space:nowrap}
+@media(max-width:420px){.bar>.button{padding-inline:.75rem;font-size:.86rem;gap:.4em}.bar>.button.arrow::after{display:none}.menu summary{font-size:0!important;padding:.5rem .7rem!important}.menu summary::before{font-size:1.2rem}}
 .bar summary{min-width:44px}
 .x-bookmarks{--brand:#0f172a;--deep:#193b50;--tint:#e9f6fb}
 .reddit-saved{--brand:#7c2d12;--deep:#85340d;--tint:#fff1e7}
