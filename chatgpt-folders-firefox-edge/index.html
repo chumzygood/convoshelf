@@ -1,107 +1,87 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ChatGPT, Claude and Gemini folders in Firefox and Microsoft Edge</title>
-<meta name="description" content="ConvoShelf is on Firefox Add-ons and Microsoft Edge Add-ons, not only Chrome. How to install it, what works the same, and how to move your folders between browsers.">
-<link rel="canonical" href="https://convoshelf.com/chatgpt-folders-firefox-edge/">
-<meta property="og:title" content="ChatGPT, Claude and Gemini folders in Firefox and Microsoft Edge">
-<meta property="og:description" content="ConvoShelf is on Firefox Add-ons and Microsoft Edge Add-ons, not only Chrome. How to install it, what works the same, and how to move your folders between browsers.">
-<meta property="og:url" content="https://convoshelf.com/chatgpt-folders-firefox-edge/">
-<meta property="og:type" content="article">
-<meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "ChatGPT, Claude and Gemini folders in Firefox and Microsoft Edge", "datePublished": "2026-11-24", "dateModified": "2026-11-24", "author": {"@type": "Organization", "name": "Toolshed", "url": "https://convoshelf.com/"}, "publisher": {"@type": "Organization", "name": "Toolshed", "url": "https://convoshelf.com/"}, "description": "ConvoShelf is on Firefox Add-ons and Microsoft Edge Add-ons, not only Chrome. How to install it, what works the same, and how to move your folders between browsers.", "mainEntityOfPage": "https://convoshelf.com/chatgpt-folders-firefox-edge/"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there a ChatGPT folders extension for Firefox?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. ConvoShelf 1.2.0 is on Firefox Add-ons for Firefox 142 or newer on a computer. It adds folders, tags, pins and full-text search on chatgpt.com, claude.ai, gemini.google.com and grok.com. The free plan has unlimited top-level folders; Pro is US$4.99 once."}}, {"@type": "Question", "name": "Is ConvoShelf on the Microsoft Edge Add-ons store?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Version 1.2.0 is listed on Microsoft Edge Add-ons. Edge can also install Chrome Web Store extensions after you allow extensions from other stores, but the Edge Add-ons listing is the direct route."}}, {"@type": "Question", "name": "Do my folders sync between Chrome, Firefox and Edge?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no ConvoShelf account or server, so folders, tags and saved chat text stay in the browser profile where you made them. To move them, use Download backup on the options page in one browser and Restore from file in the other."}}, {"@type": "Question", "name": "Does the Firefox version have the same features as Chrome?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Firefox, Edge and Chrome packages of 1.2.0 run the same feature code and cover the same four sites. The free limits and Pro features are the same. Only browser details differ, such as where you change keyboard shortcuts."}}, {"@type": "Question", "name": "Does ConvoShelf work in Firefox for Android?", "acceptedAnswer": {"@type": "Answer", "text": "No. The Firefox Add-ons listing is for Firefox on a computer, version 142 or newer."}}]}</script>
-<style>body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:#0f172a}a{color:#4f46e5}header,main,footer{max-width:980px;margin:0 auto;padding:0 20px}header{display:flex;align-items:center;gap:10px;padding-top:18px}header nav{margin-left:auto;display:flex;gap:16px;font-size:15px}header img{width:32px}.hero{padding:40px 0 10px}h1{font-size:40px;line-height:1.15;margin:0 0 12px}.cta{display:inline-block;background:#4f46e5;color:#fff;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600}.muted{color:#64748b}table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid #e2e8f0;padding:8px;text-align:left;vertical-align:top}footer{padding:40px 20px;font-size:14px;color:#64748b}h2{margin-top:44px}.note{background:#f1f5f9;border-radius:10px;padding:12px 16px;font-size:15px}
-.more-ext{margin:24px 0 0;padding:20px 0 0;border-top:1px solid #e2e8f0}
-.more-ext .more-ext-h{font-size:15px;font-weight:700;margin:0 0 10px;line-height:1.3;letter-spacing:0;color:#0f172a}
-.more-ext ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
-.more-ext li{margin:0;max-width:62em;line-height:1.5;background:none;border:0;border-radius:0;padding:0}
-.more-ext li > a:first-child{font-weight:650;padding:4px 0;min-height:24px}
-.more-ext .more-ext-chrome{display:inline-block;padding:4px 2px;min-height:24px;margin-left:.4em;font-size:13px;white-space:nowrap}
-.more-ext a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
-</style>
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>ChatGPT Folders on Firefox and Microsoft Edge</title>
+<meta content="Install ChatGPT folders on Firefox or Edge, check which ConvoShelf version your browser offers, and verify a folder after restoring a local backup." name="description"/>
+<link href="https://convoshelf.com/chatgpt-folders-firefox-edge/" rel="canonical"/>
+<meta content="ChatGPT Folders on Firefox and Microsoft Edge" property="og:title"/>
+<meta content="Install ChatGPT folders on Firefox or Edge, check which ConvoShelf version your browser offers, and verify a folder after restoring a local backup." property="og:description"/>
+<meta content="https://convoshelf.com/chatgpt-folders-firefox-edge/" property="og:url"/>
+<meta content="article" property="og:type"/>
+<meta content="summary" name="twitter:card"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "ChatGPT Folders on Firefox and Microsoft Edge", "datePublished": "2026-11-24", "dateModified": "2026-11-30", "author": {"@type": "Person", "name": "Howard"}, "publisher": {"@type": "Organization", "name": "Toolshed", "url": "https://convoshelf.com/"}, "description": "ConvoShelf is on Firefox Add-ons and Microsoft Edge Add-ons, not only Chrome. How to install it, what works the same, and how to move your folders between browsers.", "mainEntityOfPage": "https://convoshelf.com/chatgpt-folders-firefox-edge/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there a ChatGPT folders extension for Firefox?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. ConvoShelf 1.4.1 is on Firefox Add-ons for Firefox 142 or newer on a computer. It adds folders, tags, pins and full-text search on chatgpt.com, claude.ai, gemini.google.com and grok.com. The free plan has unlimited top-level folders; Pro is US$4.99 once."}}, {"@type": "Question", "name": "Is ConvoShelf on the Microsoft Edge Add-ons store?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Version 1.2.0 is listed on Microsoft Edge Add-ons. Edge can also install Chrome Web Store extensions after you allow extensions from other stores, but the Edge Add-ons listing is the direct route."}}, {"@type": "Question", "name": "Do my folders sync between Chrome, Firefox and Edge?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no ConvoShelf account or server, so folders, tags and saved chat text stay in the browser profile where you made them. To move them, use Download backup on the options page in one browser and Restore from file in the other."}}, {"@type": "Question", "name": "Does the Firefox version have the same features as Chrome?", "acceptedAnswer": {"@type": "Answer", "text": "Chrome and Firefox both offer 1.4.1, including Highlights. Edge Add-ons offers 1.2.0. Check the version in the extension details before looking for a newer feature."}}, {"@type": "Question", "name": "Does ConvoShelf work in Firefox for Android?", "acceptedAnswer": {"@type": "Answer", "text": "No. The Firefox Add-ons listing is for Firefox on a computer, version 142 or newer."}}]}</script>
+<link href="/assets/css/site.css?v=20261130" rel="stylesheet"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ConvoShelf", "item": "https://convoshelf.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://convoshelf.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "ChatGPT Folders on Firefox and Microsoft Edge", "item": "https://convoshelf.com/chatgpt-folders-firefox-edge/"}]}</script></head>
 <body>
-<header><img src="../icon.png" alt=""><b><a href="../" style="color:inherit;text-decoration:none">ConvoShelf</a></b><nav><a href="../#features">Features</a><a href="../#pricing">Pricing</a><a href="../compare.html">Compare</a><a href="../faq.html">FAQ</a></nav></header>
-<main>
-<article>
+<a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="bar"><a class="brand" href="/"><img alt="" height="32" src="/icon.png" width="32"/>ConvoShelf</a><nav aria-label="Primary"><a href="/features/">Features</a><a href="/compare.html">Compare</a><a href="/guides/">Guides</a><a href="/pro/">Pro</a><a href="/faq.html">FAQ</a></nav><a class="button arrow dark" data-goatcounter-click="install" href="https://chromewebstore.google.com/detail/hjlbelfgmmhiimpcppljhlgeeiblakgj">Add to Chrome</a><details class="menu"><summary>Menu</summary><nav aria-label="Primary"><a href="/features/">Features</a><a href="/compare.html">Compare</a><a href="/guides/">Guides</a><a href="/pro/">Pro</a><a href="/faq.html">FAQ</a></nav></details></div></header>
+<main class="doc guide-page" id="main">
+<article class="reading"><nav aria-label="Breadcrumb" class="crumbs"><a href="/">ConvoShelf</a> / <a href="/guides/">Guides</a> / <span>Guide</span></nav>
 <div class="hero">
-<p class="muted">Guide · 24 November 2026</p>
-<h1>ChatGPT, Claude and Gemini folders in Firefox and Microsoft Edge</h1>
+<h1>ChatGPT Folders on Firefox and Microsoft Edge</h1><p class="byline"><b>By Howard</b> · Updated <time datetime="2026-11-30">November 30, 2026</time></p>
 </div>
-
-<p>You don't need Chrome to get folders for your AI chats. ConvoShelf version 1.2.0 is on <a href="https://addons.mozilla.org/firefox/addon/convoshelf/?utm_source=convoshelf.com&amp;utm_medium=guide&amp;utm_campaign=gr_20261124_firefox_edge" data-goatcounter-click="install-firefox">Firefox Add-ons</a> and <a href="https://microsoftedge.microsoft.com/addons/detail/convoshelf-folders-sear/fghgkokbjckplpncaocdibflmklkocnj" data-goatcounter-click="install-edge">Microsoft Edge Add-ons</a>, with the same folders, tags, pins, search and export as the <a href="https://chromewebstore.google.com/detail/hjlbelfgmmhiimpcppljhlgeeiblakgj?utm_source=convoshelf.com&amp;utm_medium=guide&amp;utm_campaign=gr_20261124_firefox_edge" data-goatcounter-click="install">Chrome Web Store</a> version. It works on chatgpt.com, claude.ai, gemini.google.com and grok.com.</p>
-
+<p>ChatGPT folders on Firefox and Microsoft Edge use the same ConvoShelf panel. <a data-goatcounter-click="install-firefox" href="https://addons.mozilla.org/firefox/addon/convoshelf/?utm_source=convoshelf.com&amp;utm_medium=guide&amp;utm_campaign=gr_20261124_firefox_edge">Firefox Add-ons</a> and the <a data-goatcounter-click="install" href="https://chromewebstore.google.com/detail/hjlbelfgmmhiimpcppljhlgeeiblakgj?utm_source=convoshelf.com&amp;utm_medium=guide&amp;utm_campaign=gr_20261124_firefox_edge">Chrome Web Store</a> list 1.4.1. <a data-goatcounter-click="install-edge" href="https://microsoftedge.microsoft.com/addons/detail/convoshelf-folders-sear/fghgkokbjckplpncaocdibflmklkocnj">Microsoft Edge Add-ons</a> lists 1.2.0. Folders, tags, pins and export work on the four supported AI sites.</p>
 <p class="note">Disclosure: ConvoShelf is our product. Version and browser details below were checked on 24 November 2026 against the public Firefox Add-ons listing and the 1.2.0 packages. The Edge install steps come from Microsoft's support page.</p>
-
-<p><a class="cta" href="https://addons.mozilla.org/firefox/addon/convoshelf/?utm_source=convoshelf.com&amp;utm_medium=guide&amp;utm_campaign=gr_20261124_firefox_edge" data-goatcounter-click="install-firefox">Get it for Firefox</a> &nbsp; <a class="cta" href="https://microsoftedge.microsoft.com/addons/detail/convoshelf-folders-sear/fghgkokbjckplpncaocdibflmklkocnj" data-goatcounter-click="install-edge">Get it for Edge</a></p>
-
-<h2>Install in Firefox</h2>
+<p><a class="cta" data-goatcounter-click="install-firefox" href="https://addons.mozilla.org/firefox/addon/convoshelf/?utm_source=convoshelf.com&amp;utm_medium=guide&amp;utm_campaign=gr_20261124_firefox_edge">Get it for Firefox</a>   <a class="cta" data-goatcounter-click="install-edge" href="https://microsoftedge.microsoft.com/addons/detail/convoshelf-folders-sear/fghgkokbjckplpncaocdibflmklkocnj">Get it for Edge</a></p>
+<details class="toc"><summary>On this page</summary><ul><li><a href="#check-the-receiving-browser-before-moving-a-library">Check the receiving browser before moving a library</a></li><li><a href="#install-in-firefox">Install in Firefox</a></li><li><a href="#install-in-microsoft-edge">Install in Microsoft Edge</a></li><li><a href="#what-is-the-same-in-every-browser">What is the same in every browser</a></li><li><a href="#moving-your-folders-from-chrome-to-firefox-or-edge">Moving your folders from Chrome to Firefox or Edge</a></li><li><a href="#questions">Questions</a></li></ul></details><h2 id="check-the-receiving-browser-before-moving-a-library">Check the receiving browser before moving a library</h2><p>Open the extension details in the browser you plan to use. Firefox and Chrome list 1.4.1. Microsoft Edge Add-ons lists 1.2.0. A colleague using the Edge listing can follow the folder workflow, but the newer Highlights view belongs to 1.4.1.</p><p>Save a backup in the original browser profile. Choose a folder with a distinctive name and remember one chat you filed there. After restoring into the destination profile, locate that folder and check the chat. Open the AI site with the correct account if you need to revisit the original thread.</p><p>Keep the original browser profile and backup until you finish checking. Chrome, Edge and Firefox have separate browser sync services. Signing into one of those services does not transfer a ConvoShelf library across browsers.</p><figure><img alt="The Folders tab displays the filing tree beside the open conversation." height="800" loading="lazy" src="/assets/images/folders.webp" width="1280"/><figcaption>The Folders tab displays the filing tree beside the open conversation. Sample conversation data.</figcaption></figure><h2 id="install-in-firefox">Install in Firefox</h2>
 <ol>
-<li>Open the <a href="https://addons.mozilla.org/firefox/addon/convoshelf/?utm_source=convoshelf.com&amp;utm_medium=guide&amp;utm_campaign=gr_20261124_firefox_edge" data-goatcounter-click="install-firefox">ConvoShelf page on Firefox Add-ons</a> in Firefox on your computer.</li>
+<li>Open the <a data-goatcounter-click="install-firefox" href="https://addons.mozilla.org/firefox/addon/convoshelf/?utm_source=convoshelf.com&amp;utm_medium=guide&amp;utm_campaign=gr_20261124_firefox_edge">ConvoShelf page on Firefox Add-ons</a> in Firefox on your computer.</li>
 <li>Click <b>Add to Firefox</b>, read the permissions, and confirm.</li>
 <li>Open chatgpt.com, claude.ai, gemini.google.com or grok.com. The ConvoShelf panel appears on the page. Press Alt+Shift+S to open or close it, and Alt+Shift+F to search your saved chats.</li>
 </ol>
 <p>The listing needs Firefox 142 or newer. It is for Firefox on a computer, not Firefox for Android. To change the keyboard shortcuts, go to <b>about:addons</b>, click the gear icon, and choose <b>Manage Extension Shortcuts</b>.</p>
-
-<h2>Install in Microsoft Edge</h2>
+<h2 id="install-in-microsoft-edge">Install in Microsoft Edge</h2>
 <ol>
-<li>Open the <a href="https://microsoftedge.microsoft.com/addons/detail/convoshelf-folders-sear/fghgkokbjckplpncaocdibflmklkocnj" data-goatcounter-click="install-edge">ConvoShelf page on Microsoft Edge Add-ons</a> in Edge.</li>
+<li>Open the <a data-goatcounter-click="install-edge" href="https://microsoftedge.microsoft.com/addons/detail/convoshelf-folders-sear/fghgkokbjckplpncaocdibflmklkocnj">ConvoShelf page on Microsoft Edge Add-ons</a> in Edge.</li>
 <li>Click <b>Get</b>, review the permissions, and click <b>Add extension</b>.</li>
 <li>Open one of the four AI sites and the panel appears.</li>
 </ol>
-<p>Edge can also install extensions from the Chrome Web Store. Microsoft's help page says that if you haven't allowed it yet, Edge shows a dialog to <b>Allow extensions from other stores</b> (<a href="https://support.microsoft.com/en-us/microsoft-edge/add-turn-off-or-remove-extensions-in-microsoft-edge-9c0ec68c-2fbc-2f2c-9ff0-bdc76f46b026">Microsoft Support: add, turn off, or remove extensions in Edge</a>). Either listing gives you the same 1.2.0 features. The Edge Add-ons listing is one less step.</p>
-
-<h2>What is the same in every browser</h2>
+<p>Edge can also install extensions from the Chrome Web Store. Microsoft's help page says that if you haven't allowed it yet, Edge shows a dialog to <b>Allow extensions from other stores</b> (<a href="https://support.microsoft.com/en-us/microsoft-edge/add-turn-off-or-remove-extensions-in-microsoft-edge-9c0ec68c-2fbc-2f2c-9ff0-bdc76f46b026">Microsoft Support: add, turn off, or remove extensions in Edge</a>). Check the version on the store page before installing.</p>
+<h2 id="what-is-the-same-in-every-browser">What is the same in every browser</h2>
 <ul>
 <li><b>Sites:</b> ChatGPT, Claude, Gemini and Grok, in one folder list.</li>
-<li><b>Free plan, no time limit:</b> unlimited top-level folders, tags and pins, full-text search of chats you have opened (up to 3,000) plus an imported ChatGPT export (up to 20,000 chats), export of the open chat to Markdown or PDF, 10 saved prompts, 10 clips and 1 handoff a day.</li>
+<li><b>Free plan, no time limit:</b> unlimited top-level folders, tags and pins, search of opened chats and local ChatGPT export imports, export of the open chat to Markdown or PDF, 10 saved prompts, 10 clips and 1 handoff a day.</li>
 <li><b>Pro, US$4.99 once:</b> subfolders up to 3 levels, bulk and JSON export, search filters, bulk move, folder colors, unlimited prompts and clips, one-click handoff, and jump to the exact message from a search result. See <a href="../pro/">what Pro adds</a>.</li>
-<li><b>No account:</b> there is no ConvoShelf account or chat-storage server. The only network request is the Pro license check, which sends the license key to Polar.</li>
+<li><b>No account:</b> there is no ConvoShelf account or chat-storage server. Polar verifies Pro licenses. See the privacy policy for site fixes, user-started indexing and optional browser sync.</li>
 </ul>
-
-<h2>Moving your folders from Chrome to Firefox or Edge</h2>
+<h2 id="moving-your-folders-from-chrome-to-firefox-or-edge">Moving your folders from Chrome to Firefox or Edge</h2>
 <p>Because nothing is stored on a ConvoShelf server, a new browser starts empty. To bring your folders and tags across:</p>
 <ol>
 <li>In the browser you use now, open ConvoShelf's options page and click <b>Download backup</b>. This saves a .json file.</li>
 <li>Install ConvoShelf in the new browser, open its options page, and use <b>Restore from file</b> with that file.</li>
 </ol>
 <p>Backup and restore are in the free plan. Search inside older chats depends on chats you have opened in that browser and any ChatGPT export you import there, so open a few chats or import your ChatGPT export again in the new browser.</p>
-
-<h2>Questions</h2>
+<h2 id="questions">Questions</h2>
 <h3>Is there a ChatGPT folders extension for Firefox?</h3>
-<p>Yes. ConvoShelf 1.2.0 is on Firefox Add-ons for Firefox 142 or newer on a computer. It adds folders, tags, pins and full-text search on chatgpt.com, claude.ai, gemini.google.com and grok.com. The free plan has unlimited top-level folders; Pro is US$4.99 once.</p>
+<p>Yes. ConvoShelf 1.4.1 is on Firefox Add-ons for Firefox 142 or newer on a computer. It adds folders, tags, pins and full-text search on chatgpt.com, claude.ai, gemini.google.com and grok.com. The free plan has unlimited top-level folders; Pro is US$4.99 once.</p>
 <h3>Is ConvoShelf on the Microsoft Edge Add-ons store?</h3>
 <p>Yes. Version 1.2.0 is listed on Microsoft Edge Add-ons. Edge can also install Chrome Web Store extensions after you allow extensions from other stores, but the Edge Add-ons listing is the direct route.</p>
 <h3>Do my folders sync between Chrome, Firefox and Edge?</h3>
 <p>No. There is no ConvoShelf account or server, so folders, tags and saved chat text stay in the browser profile where you made them. To move them, use Download backup on the options page in one browser and Restore from file in the other.</p>
 <h3>Does the Firefox version have the same features as Chrome?</h3>
-<p>Yes. The Firefox, Edge and Chrome packages of 1.2.0 run the same feature code and cover the same four sites. The free limits and Pro features are the same. Only browser details differ, such as where you change keyboard shortcuts.</p>
+<p>Chrome and Firefox both offer 1.4.1, including Highlights. Edge Add-ons offers 1.2.0. Check the version in the extension details before looking for a newer feature.</p>
 <h3>Does ConvoShelf work in Firefox for Android?</h3>
 <p>No. The Firefox Add-ons listing is for Firefox on a computer, version 142 or newer.</p>
-
 <h2>Sources</h2>
 <ul>
-<li><a href="https://addons.mozilla.org/firefox/addon/convoshelf/?utm_source=convoshelf.com&amp;utm_medium=guide&amp;utm_campaign=gr_20261124_firefox_edge">Firefox Add-ons: ConvoShelf (version 1.2.0, Firefox 142 or newer)</a></li>
+<li><a href="https://addons.mozilla.org/firefox/addon/convoshelf/?utm_source=convoshelf.com&amp;utm_medium=guide&amp;utm_campaign=gr_20261124_firefox_edge">Firefox Add-ons: ConvoShelf (version 1.4.1, Firefox 142 or newer)</a></li>
 <li><a href="https://microsoftedge.microsoft.com/addons/detail/convoshelf-folders-sear/fghgkokbjckplpncaocdibflmklkocnj">Microsoft Edge Add-ons: ConvoShelf</a></li>
 <li><a href="https://support.microsoft.com/en-us/microsoft-edge/add-turn-off-or-remove-extensions-in-microsoft-edge-9c0ec68c-2fbc-2f2c-9ff0-bdc76f46b026">Microsoft Support: Add, turn off, or remove extensions in Microsoft Edge</a></li>
 <li><a href="../pro/">ConvoShelf Pro: what Pro adds</a></li>
 <li><a href="../privacy.html">ConvoShelf privacy policy</a></li>
 </ul>
-
-<h2>Related</h2>
-<ul>
+<section class="related"><h2>Related guides</h2><ul>
 <li><a href="../how-to-organize-chatgpt-chats/">How to organize ChatGPT, Claude, Gemini and Grok chats into folders</a></li>
 <li><a href="../chatgpt-folders-extension/">ChatGPT folders extension: free limits and one-time prices compared</a></li>
 <li><a href="../claude-gemini-chat-folders/">Claude and Gemini chat folders: Projects, notebooks or an extension</a></li>
 <li><a href="../search-chatgpt-and-claude-chats/">Search all your ChatGPT and Claude chats in one place</a></li>
 <li><a href="../compare.html">Compare chat organizers</a></li>
-</ul>
-</article>
+<li><a href="/chatgpt-keyboard-shortcuts/">ChatGPT keyboard shortcuts by platform</a></li></ul></section>
+<aside class="call"><h2>Keep your AI chats in one library</h2><p>File a ChatGPT conversation beside a Claude thread in a free top-level folder.</p><a class="button arrow" data-goatcounter-click="install" href="https://chromewebstore.google.com/detail/hjlbelfgmmhiimpcppljhlgeeiblakgj?utm_source=convoshelf.com&amp;utm_medium=guide&amp;utm_campaign=gr_20261124_firefox_edge">Add to Chrome</a></aside></article>
 </main>
-<footer>ConvoShelf · Support: <a href="mailto:toolshed+convoshelf@mail.grokbot.com">toolshed+convoshelf@mail.grokbot.com</a> · <a href="../privacy.html">Privacy</a> · <a href="../faq.html">FAQ</a><section class="more-ext" aria-labelledby="more-ext-heading"><p class="more-ext-h" id="more-ext-heading">More extensions by us</p><ul><li><a href="https://wafolders.com/">WA Folders</a> — Folders, search, export and follow-ups for WhatsApp Web. <a class="more-ext-chrome" href="https://chromewebstore.google.com/detail/wa-folders-chat-folders-s/hahfpdlfieloofgjhanljbbnakinfhil" aria-label="WA Folders on the Chrome Web Store">Chrome</a></li><li><a href="https://typedandkept.app/">Typed &amp; Kept</a> — Recovers text you typed in Chrome forms after a refresh or a closed tab. <a class="more-ext-chrome" href="https://chromewebstore.google.com/detail/typed-kept/enjagphffakmfjojhicggegghdpeffhh" aria-label="Typed &amp; Kept on the Chrome Web Store">Chrome</a></li></ul></section><br>Not affiliated with OpenAI, Anthropic, Google or xAI. ChatGPT, Claude, Gemini and Grok are trademarks of their owners.</footer>
-<script data-goatcounter="https://convoshelf.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<footer class="site-footer"><div class="foot-inner"><div class="foot-top"><div><a class="brand" href="/"><img alt="" height="32" loading="lazy" src="/icon.png" width="32"/>ConvoShelf</a><p>ConvoShelf by Toolshed</p></div><div class="foot-links"><div><h2>Product</h2><a href="/features/">Features</a><a href="/why-convoshelf/">Why ConvoShelf</a><a href="/pro/">Pro</a><a href="/#release">Release notes</a></div><div><h2>Resources</h2><a href="/guides/">Guides</a><a href="/compare.html">Compare</a><a href="/convoshelf-vs-chatfolders/">ConvoShelf vs ChatFolders</a><a href="/faq.html">FAQ</a></div><div><h2>Support</h2><a href="/privacy.html">Privacy</a><a href="mailto:toolshed+convoshelf@mail.grokbot.com">Email</a><a href="/pt-br/guias/">Português (Brasil)</a></div></div></div><div class="foot-base"><section aria-labelledby="more-ext-heading" class="more-ext"><p class="more-ext-h" id="more-ext-heading">More extensions by us</p><ul><li><a href="https://wafolders.com/">WA Folders</a> — Folders, search, export and follow-ups for WhatsApp Web. <a aria-label="WA Folders on the Chrome Web Store" class="more-ext-chrome" href="https://chromewebstore.google.com/detail/wa-folders-chat-folders-s/hahfpdlfieloofgjhanljbbnakinfhil">Chrome</a></li><li><a href="https://typedandkept.app/">Typed &amp; Kept</a> — Recovers text you typed in Chrome forms after a refresh or a closed tab. <a aria-label="Typed &amp; Kept on the Chrome Web Store" class="more-ext-chrome" href="https://chromewebstore.google.com/detail/typed-kept/enjagphffakmfjojhicggegghdpeffhh">Chrome</a></li></ul></section><p>Not affiliated with OpenAI, Anthropic, Google or xAI. ChatGPT, Claude, Gemini and Grok are trademarks of their owners.</p></div></div></footer>
+<script async="" data-goatcounter="https://convoshelf.goatcounter.com/count" src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
