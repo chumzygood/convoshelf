@@ -20,7 +20,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://convoshelf.com/'
 STORE = 'https://chromewebstore.google.com/detail/hjlbelfgmmhiimpcppljhlgeeiblakgj'
-ANALYTICS = '<script data-goatcounter="https://convoshelf.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>'
+ANALYTICS = '<script data-goatcounter="https://convoshelf.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
 CSS = '/assets/css/site.css?v=20261130'
 FAMILY = {'x-bookmarks': 'X Bookmarks Shelf', 'watch-later': 'Watch Later Shelf', 'reddit-saved': 'Saved Shelf for Reddit'}
 
@@ -153,6 +153,15 @@ def article_shell(s, path, updated, pt):
     a.append(node('<aside class="call"><h2>'+('Organize suas conversas com o ConvoShelf' if pt else 'Keep your AI chats in one library')+'</h2><p>'+('Pastas gratuitas para ChatGPT, Claude, Gemini e Grok.' if pt else 'File a ChatGPT conversation beside a Claude thread in a free top-level folder.')+'</p>'+install(pt,url=original['href'] if original else STORE)+'</aside>'))
 
 
+def write_page(path, document, original):
+    # Preserve the literal tracking snippet, including the async attribute spelling.
+    pattern = r'<script\b[^>]*data-goatcounter=[^>]*></script>'
+    previous = re.search(pattern, original, re.I)
+    snippet = previous.group() if previous else ANALYTICS
+    output = re.sub(pattern, lambda _: snippet, str(document).rstrip(), flags=re.I)
+    path.write_text(output+'\n')
+
+
 def frame(path, updated, refresh_guide=False):
     raw=path.read_text()
     if path.name.startswith('google') or 'google-site-verification:' in raw[:64]:
@@ -168,7 +177,7 @@ def frame(path, updated, refresh_guide=False):
             for related in article.select('section.related'):
                 related.unwrap()
             article_shell(s, path, updated, url_for(path).startswith('/pt-br/'))
-            path.write_text(str(s).rstrip()+'\n')
+            write_page(path, s, raw)
         return
     s=soup(raw)
     rel=path.relative_to(ROOT).as_posix()
@@ -212,7 +221,7 @@ def frame(path, updated, refresh_guide=False):
             with Image.open(target) as im: img['width'],img['height']=map(str,im.size)
         img.attrs.setdefault('alt','')
         if not img.find_parent('header') and not img.get('fetchpriority'):img['loading']='lazy'
-    path.write_text(str(s)+'\n')
+    write_page(path, s, raw)
 
 
 def pages():

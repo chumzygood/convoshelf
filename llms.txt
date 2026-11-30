@@ -7,6 +7,7 @@ Current version: 1.4.1, on the Chrome Web Store as of November 28, 2026; Firefox
 There is no ConvoShelf account or chat-storage server. Folders, tags and saved chat text stay in the browser. ConvoShelf's own network requests are the Pro license check, which sends the license key to Polar, and, only after you have seen its notice, an optional check of https://convoshelf.com/fixes/v1.json, a settings-only file fetched with no cookies, identifiers or chat data, which you can turn off in Options. Indexing and site actions talk only to the AI site you are signed in to. Optional Pro browser sync goes through your browser vendor and never includes chat text or clip bodies. Search depends on chats opened or indexed in this browser, plus any ChatGPT or Claude export you import. Official exports from Gemini or Grok cannot be imported. ConvoShelf is not affiliated with OpenAI, Anthropic, Google or xAI.
 
 ## Product and help
+
 - [Features and pricing](https://convoshelf.com/)
 - [Install ConvoShelf on Chrome](https://chromewebstore.google.com/detail/hjlbelfgmmhiimpcppljhlgeeiblakgj)
 - [Firefox listing](https://addons.mozilla.org/firefox/addon/convoshelf/)
@@ -28,7 +29,10 @@ There is no ConvoShelf account or chat-storage server. Folders, tags and saved c
 - [ChatGPT Projects vs a folders extension: when to use each](https://convoshelf.com/chatgpt-projects-vs-folders-extension/)
 - [GPT-5.6 Sol retires Dec 23: what happens to your ChatGPT chats](https://convoshelf.com/gpt-5-6-sol-retirement/)
 - [ChatGPT export ZIP incomplete or won't extract](https://convoshelf.com/chatgpt-data-export-incomplete-zip/)
-- [All guides](https://convoshelf.com/guides/)
+- [Guides by task: folders, backups, privacy and account access](https://convoshelf.com/guides/)
+- [Guias em português](https://convoshelf.com/pt-br/guias/)
+- [ChatGPT folders extension comparison and three-chat test](https://convoshelf.com/chatgpt-folders-extension/)
+- [Diagnose a device-limit notice](https://convoshelf.com/chatgpt-device-limit-reached/)
 - [All features, each with a short video](https://convoshelf.com/features/)
 - [FAQ](https://convoshelf.com/faq.html)
 - [Compare options](https://convoshelf.com/compare.html)

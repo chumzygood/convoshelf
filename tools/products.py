@@ -1,6 +1,10 @@
-# Generates the Shelf product pages, compare pages, home family section and sitemap.
-# python3 tools/products.py   (site is live at https://convoshelf.com/; rerunning rewrites every lastmod to today)
-import json, os, html, re, datetime
+"""Generate the three Shelf companion product families. Run with python3 tools/products.py."""
+import html
+import json
+import os
+from pathlib import Path
+
+from site_layout import frame
 BASE = "https://convoshelf.com/"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEMO_DATE = "2026-10-15"
@@ -37,7 +41,6 @@ P = [
   faq=[("How do I search my Watch Later list?","Install Watch Later Shelf, open youtube.com/playlist?list=WL, press Capture all in the 🎞 panel, then use the Search tab."),("How do I delete all watched videos from Watch Later?","With Pro: in Search, set Show to Watched, press Select all, then Remove from playlist. Videos go one at a time, about 1.3 seconds each."),("Is there a removal limit?","No. Pro has no monthly cap."),("Does it work on other playlists?","Yes, any playlist page you can open."),("Is Pro a subscription?","No. Pro is a single $4.99 payment.")],
   comp=[("YouTube's Watch Later","No search, no filters, remove one video at a time, 5,000 cap","Search, filters, bulk remove"),("Watch Later Tidy","Subscription Pro; 1,000 removals per 30 days for new installs","$4.99 once, no removal cap"),("YouTube Watch Later Organizer","Manual scrolling, low ratings","Capture all scrolls for you; folders and tags"),("PocketTube","Organizes channels and playlists, not the videos inside","Works on the videos in Watch Later")]),
 ]
-FAMILY = [("", "ConvoShelf", "Folders, search and export for ChatGPT, Claude, Gemini and Grok chats.")] + [(p["slug"] + "/", p["name"] + (" for Reddit" if p["slug"] == "reddit-saved" else ""), p["desc"].split(". ")[0] + ".") for p in P]
 def head(title, desc, url, img, extra_ld, color, icon):
     return f"""<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>{E(title)}</title><meta name=description content="{E(desc)}"><link rel=canonical href="{url}"><link rel=icon href="{icon}"><meta name=theme-color content="{color}">
 <meta property=og:type content=website><meta property=og:site_name content=ConvoShelf><meta property=og:url content="{url}"><meta property=og:title content="{E(title)}"><meta property=og:description content="{E(desc)}"><meta property=og:image content="{img}"><meta property=og:image:width content=1200><meta property=og:image:height content=630>
@@ -86,9 +89,6 @@ for p in P:
 
 # The home, FAQ, comparison and sitemap are independently maintained static files.
 # Regenerate only the three product families owned by this script.
-from pathlib import Path
-from site_layout import frame
-
 for product in P:
     directory = Path(ROOT) / product["slug"]
     for filename in ("index.html", "compare/index.html", "bye.html"):
