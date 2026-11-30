@@ -1,7 +1,9 @@
 """Apply ConvoShelf's static layout. Run from any directory with Python 3, bs4 and Pillow.
 
 For a new guide, start with a main/article, its real head metadata and a single h1.
-Use python3 tools/site.py path/to/index.html --updated YYYY-MM-DD.
+Use python3 tools/site_layout.py path/to/index.html --updated YYYY-MM-DD.
+For a guide copied from an already styled article, update its canonical, language
+links, metadata and body, then use --refresh-guide with that path and date.
 """
 import argparse
 import json
@@ -51,6 +53,12 @@ def layout(s, path, pt):
            ('/pt-br/guias/' if pt else '/guides/','Guias' if pt else 'Guides'),('/pro/','Pro'),('/faq.html','FAQ')]
     links = ''.join(link(*item) for item in nav)
     brand = '<a class="brand" href="/"><img src="/icon.png" width="32" height="32" alt="">ConvoShelf</a>'
+    if family:
+        slug = path.relative_to(ROOT).parts[0]
+        s.body['class'] = [slug]
+        family_url = '/'+slug+'/'
+        brand = f'<a class="brand" href="{family_url}"><img src="{family_url}icon.png" width="32" height="32" alt="">{family}</a>'
+        links = ''.join(link(family_url+fragment,label) for fragment,label in [('#features','Features'),('compare/','Compare'),('#pricing','Pricing'),('#faq','FAQ')])
     group = f'<nav aria-label="{"Principal" if pt else "Primary"}">{links}</nav>'
     nav_cta = install(pt, True) if not family else link('/#family','All tools')
     hdr = node(f'<header class="site-header"><div class="bar">{brand}{group}{nav_cta}<details class="menu"><summary>Menu</summary>{group}</details></div></header>')
@@ -65,13 +73,19 @@ def layout(s, path, pt):
                ('Recursos' if pt else 'Resources',[nav[2],nav[1],('/convoshelf-vs-chatfolders/','ConvoShelf vs ChatFolders'),nav[4]]),
                ('Suporte' if pt else 'Support',[('/privacy.html','Privacidade' if pt else 'Privacy'),('mailto:toolshed+convoshelf@mail.grokbot.com','Email'),(alt,'English' if pt else 'Português (Brasil)')])]
     old = s.footer
-    extra = str(old.select_one('.more-ext')) if old and old.select_one('.more-ext') else ''
+    extra_node = old.select_one('.more-ext') if old else None
+    if extra_node is None and family:
+        extra_node = soup((ROOT/'index.html').read_text()).select_one('footer .more-ext')
+    extra = str(extra_node) if extra_node else ''
     disclaimer = 'Not affiliated with OpenAI, Anthropic, Google or xAI. ChatGPT, Claude, Gemini and Grok are trademarks of their owners.'
     if pt:
         disclaimer = 'Sem afiliação com OpenAI, Anthropic, Google ou xAI. As marcas pertencem aos respectivos titulares.'
-    if family and old:
-        disclaimer = old.get_text(' ',strip=True).split('Chrome')[-1].strip()
+    if family:
+        disclaimer = {'X Bookmarks Shelf':'Not affiliated with X Corp.', 'Saved Shelf for Reddit':'Saved Shelf is an independent tool, not made by or affiliated with Reddit, Inc.', 'Watch Later Shelf':'Not affiliated with YouTube or Google. YouTube is a trademark of Google LLC.'}[family]
     cols = ''.join('<div><h2>'+title+'</h2>'+''.join(link(*item) for item in items)+'</div>' for title,items in columns)
+    if family:
+        slug = path.relative_to(ROOT).parts[0]
+        cols += '<div><h2>'+family+'</h2>'+link('/'+slug+'/', 'Product overview')+link('/'+slug+'/compare/','Compare options')+link('/'+slug+'/bye.html','Uninstall feedback')+'</div>'
     foot = node(f'<footer class="site-footer"><div class="foot-inner"><div class="foot-top"><div>{brand}<p>ConvoShelf by Toolshed</p></div><div class="foot-links">{cols}</div></div><div class="foot-base">{extra}<p>{escape(disclaimer)}</p></div></div></footer>')
     if old:
         old.replace_with(foot)
@@ -139,9 +153,22 @@ def article_shell(s, path, updated, pt):
     a.append(node('<aside class="call"><h2>'+('Organize suas conversas com o ConvoShelf' if pt else 'Keep your AI chats in one library')+'</h2><p>'+('Pastas gratuitas para ChatGPT, Claude, Gemini e Grok.' if pt else 'File a ChatGPT conversation beside a Claude thread in a free top-level folder.')+'</p>'+install(pt,url=original['href'] if original else STORE)+'</aside>'))
 
 
-def frame(path, updated):
+def frame(path, updated, refresh_guide=False):
     raw=path.read_text()
-    if 'google-site-verification:' in raw[:64] or 'class="site-header"' in raw:
+    if path.name.startswith('google') or 'google-site-verification:' in raw[:64]:
+        return
+    if 'class="site-header"' in raw:
+        if refresh_guide:
+            s = soup(raw)
+            article = s.select_one('main article:has(.byline)')
+            if article is None:
+                raise ValueError(f'{path.name} has no styled article to refresh')
+            for component in article.select('.crumbs, .byline, .toc, aside.call'):
+                component.decompose()
+            for related in article.select('section.related'):
+                related.unwrap()
+            article_shell(s, path, updated, url_for(path).startswith('/pt-br/'))
+            path.write_text(str(s).rstrip()+'\n')
         return
     s=soup(raw)
     rel=path.relative_to(ROOT).as_posix()
@@ -195,7 +222,10 @@ def pages():
 if __name__=='__main__':
     cli=argparse.ArgumentParser(description=__doc__)
     cli.add_argument('paths',nargs='*',type=Path)
+    cli.add_argument('--refresh-guide',action='store_true',help='Refresh navigation, byline and schema on specified styled guides')
     cli.add_argument('--updated',default=date.today().isoformat())
     args=cli.parse_args()
+    if args.refresh_guide and not args.paths:
+        cli.error('--refresh-guide needs a guide path')
     for file in [p.resolve() for p in args.paths] or pages():
-        frame(file,args.updated)
+        frame(file,args.updated,args.refresh_guide)

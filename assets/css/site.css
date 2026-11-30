@@ -152,3 +152,48 @@ form textarea {max-width:100%}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 .more-ext{font-size:.81rem}.more-ext-h{font-weight:650}.more-ext ul{padding:0;list-style:none}.more-ext li{margin:0}.more-ext a{min-height:44px}.more-ext-chrome{margin-left:.4rem}
+
+/* Pro feedback dialog */
+
+#wn{position:fixed;right:16px;bottom:16px;z-index:50;width:340px;max-width:calc(100vw - 32px);box-sizing:border-box;background:#fff;color:#0f172a;border:1px solid #cbd5e1;border-radius:12px;box-shadow:0 6px 24px rgba(15,23,42,.14);padding:14px 16px 16px;font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+#wn[hidden]{display:none}
+#wn h2{font-size:16px;margin:0 36px 10px 0;line-height:1.35}
+#wn .x{position:absolute;top:6px;right:6px;width:40px;height:40px;border:0;background:none;border-radius:8px;font-size:22px;line-height:1;color:#475569;cursor:pointer}
+#wn .x:hover{background:#f1f5f9}
+#wn fieldset{border:0;margin:0;padding:0;display:grid;gap:4px}
+#wn .open{display:none}
+#wn.mini form>*:not(h2){display:none}#wn.mini .open{display:inline-block}#wn.mini h2{margin-bottom:8px}
+#wn label.o{display:flex;align-items:center;gap:10px;min-height:36px;padding:4px 10px;border:1px solid #e2e8f0;border-radius:8px;cursor:pointer}
+#wn label.o:hover{border-color:#a5b4fc}
+#wn label.o:has(input:checked){border-color:#4f46e5;background:#eef2ff}
+#wn input[type=radio]{width:18px;height:18px;margin:0;accent-color:#4f46e5}
+#wn .t{display:block;margin:10px 0 4px;font-size:15px;color:#334155}
+#wn input[type=text]{width:100%;box-sizing:border-box;min-height:40px;padding:8px 10px;border:1px solid #94a3b8;border-radius:8px;font:inherit}
+#wn .row{display:flex;align-items:center;gap:12px;margin-top:12px}
+#wn .send{background:#4f46e5;color:#fff;border:0;border-radius:10px;padding:10px 18px;min-height:44px;font:inherit;font-weight:600;cursor:pointer}
+#wn .send:hover{background:#4338ca}
+#wn .send:disabled{background:#94a3b8;cursor:not-allowed}
+#wn .skip{background:none;border:0;color:#475569;font:inherit;font-size:15px;text-decoration:underline;cursor:pointer;min-height:44px;padding:0 4px}
+#wn .fine{font-size:14px;color:#475569;margin:8px 0 0}
+#wn :focus-visible{outline:3px solid #4f46e5;outline-offset:2px}
+#wn .err{color:#b91c1c;font-size:15px;margin:8px 0 0}
+@media (max-width:520px){#wn{right:8px;left:8px;bottom:8px;width:auto;max-width:none;max-height:70vh;overflow:auto}}
+@media (prefers-reduced-motion:no-preference){#wn.in{animation:wnin .2s ease-out}@keyframes wnin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}}
+
+[hidden]{display:none!important}
+.price{font-size:2.4rem;font-weight:750;color:var(--ink)}.price small{font-size:1rem;color:var(--muted)}
+button.cta{border:0}.cta:disabled{opacity:.65}.home-hero+.wrap video{max-height:560px;margin:1rem auto}
+dt{font-weight:700;color:var(--ink);margin-top:1rem}dd{margin:.25rem 0 1.1rem}
+.feature-page video[data-poster-m]{aspect-ratio:8/5}
+@media(max-width:600px){.feature-page video[data-poster-m]{aspect-ratio:4/5}}
+.tile .tile-preview{padding:1.15rem 1.55rem 0;background:linear-gradient(145deg,#e7e4fd,#f5f3ff);overflow:hidden;height:clamp(145px,16vw,195px);border-bottom:1px solid var(--line)}
+.tile:nth-child(2) .tile-preview{background:linear-gradient(145deg,#deeaf1,#f0f6f7)}
+.tile:nth-child(3) .tile-preview{background:linear-gradient(145deg,#f6e6d9,#fcf6ee)}
+.tile-preview img{border:1px solid #dddbe4;border-radius:9px 9px 0 0;box-shadow:var(--shadow)}
+a:where(:not(.card,.tile,.brand,.button,.cta)){min-inline-size:44px}
+.reading :is(p,li,td,th,dd,.box) a:not(.card,.cta,.button),.band :is(p,td,th) a,.duo section>a,.section-title>a,.availability a{display:inline-block;min-height:44px;padding-block:.55em}
+.bar summary{min-width:44px}
+.x-bookmarks{--brand:#0f172a;--deep:#193b50;--tint:#e9f6fb}
+.reddit-saved{--brand:#7c2d12;--deep:#85340d;--tint:#fff1e7}
+.watch-later{--brand:#681919;--deep:#681919;--tint:#fff1f1}
+.bar>.brand~a:last-of-type:not(.button){display:inline-flex;align-items:center;min-height:44px;margin-left:auto;font-size:.88rem}
