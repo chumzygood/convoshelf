@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "minVersion": "1.3.0",
-  "maxVersion": "1.3.0",
+  "maxVersion": "1.5.1",
   "expires": "2027-02-01T00:00:00Z",
   "sites": {}
 }
