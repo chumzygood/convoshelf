@@ -1,0 +1,6 @@
+key file: 74280afd280c48aa0b2ad5c97d984ec2.txt 200
+https://api.indexnow.org/indexnow 200
+https://www.bing.com/indexnow 200
+https://yandex.com/indexnow 200
+pinged 2026-12-02 5:16 PM ET
+urls 5 (home, /business, /pro/, faq.html, llms.txt)
