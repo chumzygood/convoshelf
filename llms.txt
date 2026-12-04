@@ -25,6 +25,8 @@ There is no ConvoShelf account or chat-storage server. Folders, tags and saved c
 - [How to delete your Grok chat history (and keep a copy first)](https://convoshelf.com/delete-grok-chat-history/)
 - [ChatGPT timestamps: how to see when a message was sent](https://convoshelf.com/chatgpt-message-timestamps/)
 - [Claude's new Projects beta: what happens to your existing projects](https://convoshelf.com/claude-new-projects-beta/)
+- [How to export a Claude chat: one conversation or your whole account](https://convoshelf.com/export-claude-chat/)
+- [How to export a Gemini chat: one reply, the whole chat, or everything](https://convoshelf.com/export-gemini-chat/)
 - [Character.AI chats up for auction Dec 1: export or delete yours](https://convoshelf.com/character-ai-chat-auction-export-delete/)
 - [How to save part of a ChatGPT answer and find it again](https://convoshelf.com/save-part-of-chatgpt-answer/)
 - [How to organize Claude chats into folders](https://convoshelf.com/organize-claude-chats-into-folders/)
