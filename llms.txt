@@ -30,6 +30,7 @@ There is no ConvoShelf account or chat-storage server. Folders, tags and saved c
 - [How to organize Claude chats into folders](https://convoshelf.com/organize-claude-chats-into-folders/)
 - [Claude Sonnet 4.6 leaves the model selector Dec 8: your chats and Sonnet 5.5](https://convoshelf.com/claude-sonnet-4-6-leaving-model-selector/)
 - [How to delete multiple Gemini chats at once (November 2026)](https://convoshelf.com/delete-multiple-gemini-chats/)
+- [Gemini chats not syncing between phone and web? Where they went](https://convoshelf.com/gemini-chats-not-syncing/)
 - [ChatGPT thumbs up or down can send the whole chat to training, even if you opted out](https://convoshelf.com/chatgpt-thumbs-feedback-training/)
 - [API key pasted into ChatGPT or Claude? Rotate it, find it, delete it](https://convoshelf.com/find-api-key-in-chatgpt-chat-history/)
 - [ChatGPT Projects vs a folders extension: when to use each](https://convoshelf.com/chatgpt-projects-vs-folders-extension/)
