@@ -12,7 +12,7 @@
 <noscript><p class="fine">Checkout needs JavaScript. You can also open it from the extension: click the ConvoShelf icon in your browser's toolbar and press Get Pro.</p></noscript>
 <p class="fine">Checkout is run by Polar, our payment provider and merchant of record. The checkout page shows our company name, Toolshed, which makes ConvoShelf. The price is in US dollars, and any tax for your country is shown before you pay.</p>
 <p class="fine" id="install">No ConvoShelf yet? <a data-goatcounter-click="install" href="https://chromewebstore.google.com/detail/hjlbelfgmmhiimpcppljhlgeeiblakgj">Add it to Chrome free</a> first, try it, then come back.</p>
-<p class="muted also-stores">Version 1.8.0 is live on the <a data-goatcounter-click="install" href="https://chromewebstore.google.com/detail/hjlbelfgmmhiimpcppljhlgeeiblakgj">Chrome Web Store</a>, <a data-goatcounter-click="install-firefox" href="https://addons.mozilla.org/firefox/addon/convoshelf/">Firefox Add-ons</a> and <a data-goatcounter-click="install-edge" href="https://microsoftedge.microsoft.com/addons/detail/convoshelf-folders-sear/fghgkokbjckplpncaocdibflmklkocnj">Microsoft Edge Add-ons</a> (December 4, 2026). Also on <a data-goatcounter-click="install-firefox" href="https://addons.mozilla.org/firefox/addon/convoshelf/">Firefox</a> and <a data-goatcounter-click="install-edge" href="https://microsoftedge.microsoft.com/addons/detail/convoshelf-folders-sear/fghgkokbjckplpncaocdibflmklkocnj">Edge</a>.</p>
+<p class="muted also-stores">Version 1.8.1 is live on the <a data-goatcounter-click="install" href="https://chromewebstore.google.com/detail/hjlbelfgmmhiimpcppljhlgeeiblakgj">Chrome Web Store</a>, <a data-goatcounter-click="install-firefox" href="https://addons.mozilla.org/firefox/addon/convoshelf/">Firefox Add-ons</a> and <a data-goatcounter-click="install-edge" href="https://microsoftedge.microsoft.com/addons/detail/convoshelf-folders-sear/fghgkokbjckplpncaocdibflmklkocnj">Microsoft Edge Add-ons</a>. Version 1.9.0 is in store review and is not live yet.</p>
 <h2 id="business">Buying for a team?</h2>
 <p>Business packs unlock the same features as Pro for each seat. Pay once, no subscription. One license key covers the pack; one seat is one employee in one browser profile.</p>
 <div aria-label="Business packs and one-time prices in US dollars" class="table-wrap" role="region" tabindex="0"><table class="pack-table"><thead><tr><th scope="col">Pack</th><th scope="col">One-time USD</th><th scope="col"></th></tr></thead><tbody>
@@ -25,7 +25,14 @@
 <p class="fine">Checkout is run by Polar. Pack prices are in US dollars; tax is shown at checkout. <a href="/business#terms">License terms and refunds</a>.</p>
 <p class="fine">ConvoShelf Pro is a personal license for one person. Refunds go through Polar within 14 days of purchase. <a href="/business#terms">License terms</a>.</p>
 </div>
-<h2>What Pro adds</h2><p class="muted">Rows marked 1.8.0 are live on Chrome, Firefox and Edge.</p>
+<h2>Coming in 1.9.0 (in store review)</h2>
+<p>Version 1.8.1 is live on the <a data-goatcounter-click="install" href="https://chromewebstore.google.com/detail/hjlbelfgmmhiimpcppljhlgeeiblakgj">Chrome Web Store</a>, <a data-goatcounter-click="install-firefox" href="https://addons.mozilla.org/firefox/addon/convoshelf/">Firefox Add-ons</a> and <a data-goatcounter-click="install-edge" href="https://microsoftedge.microsoft.com/addons/detail/convoshelf-folders-sear/fghgkokbjckplpncaocdibflmklkocnj">Microsoft Edge Add-ons</a>. Version 1.9.0 is in store review and is not live yet.</p><ul>
+<li>Export and import auto-file rules as a ConvoShelf filing-rules JSON file, including the fallback setting. Folders are matched by path in the other browser, and missing folders can be created on import. Merge adds rules and never turns off an active fallback folder or &quot;Ask where to file&quot;; Replace swaps the rule set and says so in the preview. Full backups carry your rules and fallback; a Free restore keeps the first 2 rules and reports any skipped (Pro keeps all).</li>
+<li>A fallback folder (Free, and it does not use a rule slot) can receive new chats you open that match no auto-file rule, such as &quot;Pending Review&quot;. Only chats you open live in the AI site are routed. You can include the fallback when applying rules to existing chats.</li>
+<li>Move a folder, with its subfolders and chats, by dragging it onto another folder or the sticky &quot;top level&quot; strip, or with the folder menu's Move to&hellip; picker. Nesting into another folder is Pro; Move to top level is Free. A 10-second Undo toast restores the old place.</li>
+<li>Pro can Ask where to file when a chat you open matches no rule: a quiet card offers recent folders, multi-folder pick, create a folder, or Postpone. It waits until the answer finishes, follows the panel theme, and stays at least 12 px above the chat box so it never covers Send. Dismissing it with &#x2715; or Esc is remembered for that chat.</li>
+</ul>
+<h2>What Pro adds</h2><p class="muted">Rows marked 1.8.0 are in the live 1.8.1 release on Chrome, Firefox and Edge. Rows marked 1.9.0 are coming in 1.9.0 (in store review) and are not live yet.</p>
 <div aria-label="Comparison table" class="table-wrap" role="region" tabindex="0"><table><tbody><tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col">Pro</th></tr>
 <tr><td>Folders and subfolders</td><td>Unlimited top-level folders</td><td>Unlimited folders + subfolders (3 levels)</td></tr>
 <tr><td>Full-text search</td><td>Opened/indexed chats, no live chat-count cap; ChatGPT, Claude and Grok imports up to 20,000 combined; Show more in pages of 50</td><td>Same search, plus AI, folder, tag, date, role and code filters</td></tr>
@@ -49,6 +56,10 @@
 <tr><td>On-page highlights (1.8.0)</td><td>5 colors; count toward the 15 bookmark limit</td><td>Unlimited</td></tr>
 <tr><td>Prompt timeline on long chats (1.8.0)</td><td>Jumps to your prompts</td><td>Also marks bookmarks and headings</td></tr>
 <tr><td>Auto-file rules</td><td>2</td><td>Unlimited</td></tr>
+<tr><td>Auto-file rule export and import (1.9.0, in store review)</td><td>Yes; a Free restore keeps the first 2 rules</td><td>Yes; keeps every rule</td></tr>
+<tr><td>Fallback folder for unmatched new chats (1.9.0, in store review)</td><td>Yes; does not use a rule slot</td><td>Yes</td></tr>
+<tr><td>Ask where to file unmatched new chats (1.9.0, in store review)</td><td>-</td><td>Yes</td></tr>
+<tr><td>Move a folder with its chats (1.9.0, in store review)</td><td>Move to top level</td><td>Nest into another folder, or move to top level</td></tr>
 <tr><td>Select and redact turns</td><td>-</td><td>Yes; preview before export. From 1.8.0, every format the export tab offers</td></tr>
 <tr><td>Jump to the exact message from a search result</td><td>-</td><td>Yes</td></tr>
 <tr><td>Media gallery (images, files, code blocks, artifacts)</td><td>Open chat</td><td>All indexed chats</td></tr>
