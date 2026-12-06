@@ -29,6 +29,7 @@ There is no ConvoShelf account or chat-storage server. Folders, tags and saved c
 - [How to export a Claude chat: one conversation or your whole account](https://convoshelf.com/export-claude-chat/)
 - [How to export a Gemini chat: one reply, the whole chat, or everything](https://convoshelf.com/export-gemini-chat/)
 - [How to find old ChatGPT conversations when ChatGPT can't recall them](https://convoshelf.com/find-old-chatgpt-conversations/)
+- [Claude on Apple Watch: where your watch chats go and how to find them](https://convoshelf.com/claude-apple-watch-chats/)
 - [Character.AI chats up for auction Dec 1: export or delete yours](https://convoshelf.com/character-ai-chat-auction-export-delete/)
 - [How to save part of a ChatGPT answer and find it again](https://convoshelf.com/save-part-of-chatgpt-answer/)
 - [How to organize Claude chats into folders](https://convoshelf.com/organize-claude-chats-into-folders/)
