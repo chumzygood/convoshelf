@@ -1,0 +1,3 @@
+api.indexnow.org: 200
+www.bing.com: 200
+yandex.com: 202
