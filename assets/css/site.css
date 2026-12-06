@@ -1,6 +1,6 @@
 :root {
   color-scheme: light;
-  --ink: #19192a; --copy: #353546; --muted: #595b70; --line: #dfdfe8;
+  --ink: #19192a; --copy: #353546; --muted: #595b70; --line: #8d8ea3;
   --paper: #fff; --wash: #f7f7fb; --tint: #f0efff; --brand: #4f46e5;
   --deep: #3930b6; --night: #1d1a39; --lavender: #c7c2ff;
   --s1: .5rem; --s2: 1rem; --s3: 1.5rem; --s4: 2rem; --section: clamp(3.5rem,7vw,6rem);
@@ -149,6 +149,19 @@ form textarea {max-width:100%}
  .library-art{min-height:0;padding:23px 22px 35px}.library-art img{width:61%}.actions{margin-top:1.2rem}
  .trust{gap:.25rem 1.25rem;font-size:.8rem}.section-title{align-items:start;flex-direction:column;gap:.2rem}.foot-links{grid-template-columns:1fr 1fr;gap:1rem}.doc{padding:0 18px;margin-top:1rem}
  .tile-grid {grid-template-columns:1fr}.table-wrap table{width:max-content;min-width:100%;max-width:60rem}.table-wrap :is(td,th){max-width:min(50vw,18rem)}
+}
+
+@media(max-width:650px){
+ .table-wrap[aria-label="Comparison table"]{overflow:visible}
+ .table-wrap[aria-label="Comparison table"] table{display:block;width:100%;min-width:0;max-width:none}
+ .table-wrap[aria-label="Comparison table"] thead{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+ .table-wrap[aria-label="Comparison table"] tbody,.table-wrap[aria-label="Comparison table"] tr,.table-wrap[aria-label="Comparison table"] th,.table-wrap[aria-label="Comparison table"] td{display:block;width:100%;max-width:none;min-width:0;box-sizing:border-box}
+ .table-wrap[aria-label="Comparison table"] tr{border-bottom:1px solid var(--line);padding:.35rem 0 .55rem}
+ .table-wrap[aria-label="Comparison table"] tr:last-child{border-bottom:0}
+ .table-wrap[aria-label="Comparison table"] th[scope="row"]{background:transparent;border-bottom:0;padding-bottom:.2rem}
+ .table-wrap[aria-label="Comparison table"] td{border-bottom:0;padding-top:.2rem;padding-bottom:.2rem}
+ .table-wrap[aria-label="Comparison table"] td:nth-of-type(1)::before{content:"Free: ";font-weight:650}
+ .table-wrap[aria-label="Comparison table"] td:nth-of-type(2)::before{content:"Pro: ";font-weight:650}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 .more-ext{font-size:.81rem}.more-ext-h{font-weight:650}.more-ext ul{padding:0;list-style:none}.more-ext li{margin:0}.more-ext a{min-height:44px}.more-ext-chrome{margin-left:.4rem}
