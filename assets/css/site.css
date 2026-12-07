@@ -215,3 +215,4 @@ dt{font-weight:700;color:var(--ink);margin-top:1rem}dd{margin:.25rem 0 1.1rem}
 .reddit-saved{--brand:#7c2d12;--deep:#85340d;--tint:#fff1e7}
 .watch-later{--brand:#681919;--deep:#681919;--tint:#fff1f1}
 .bar>.brand~a:last-of-type:not(.button){display:inline-flex;align-items:center;min-height:44px;margin-left:auto;font-size:.88rem}
+.kit-signup{--ks-btn:#4f46e5}
