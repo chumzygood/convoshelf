@@ -19,7 +19,7 @@
 <p>Inside the ZIP, the conversations are in JSON. Each chat has a <code>create_time</code> (when it started) and an <code>update_time</code> (the last change), and each message inside the chat carries its own <code>create_time</code>. These are Unix timestamps in seconds, like 1795536000. To read one in a spreadsheet, put it in A2 and use <code>=A2/86400+DATE(1970,1,1)</code>, formatted as date and time. The result is UTC, so add or subtract your offset. 1795536000 is November 24, 2026, 16:00 UTC, which is 11:00 AM in New York.</p>
 <p>The export is a snapshot. Messages you send after downloading it aren't in it.</p>
 <h2 id="see-the-time-on-the-page-with-convoshelf">See the time on the page with ConvoShelf</h2>
-<p>We build ConvoShelf, an extension that adds folders, tags and search to ChatGPT, Claude, Gemini and Grok. Version 1.5.0, live on the Chrome Web Store, Firefox and Edge since November 30, 2026, added message times. Hover over a message and a tooltip shows one of two labels:</p>
+<p>We build ConvoShelf, an extension that adds folders, tags and search to ChatGPT, Claude, Gemini and Grok. Version 1.5.0, released on the Chrome Web Store, Firefox and Edge on November 30, 2026, added message times. Hover over a message and a tooltip shows one of two labels:</p>
 <ul>
 <li><strong>Sent</strong> plus a date and time, when the page itself provides that message's own time.</li>
 <li><strong>First seen</strong> plus a date and time, when it doesn't. That's the moment ConvoShelf first saw the message in this browser.</li>
