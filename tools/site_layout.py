@@ -82,7 +82,13 @@ def layout(s, path, pt):
         disclaimer = 'Sem afiliação com OpenAI, Anthropic, Google ou xAI. As marcas pertencem aos respectivos titulares.'
     if family:
         disclaimer = {'X Bookmarks Shelf':'Not affiliated with X Corp.', 'Saved Shelf for Reddit':'Saved Shelf is an independent tool, not made by or affiliated with Reddit, Inc.', 'Watch Later Shelf':'Not affiliated with YouTube or Google. YouTube is a trademark of Google LLC.'}[family]
-    cols = ''.join('<div><h2>'+title+'</h2>'+''.join(link(*item) for item in items)+'</div>' for title,items in columns)
+    site_home = soup((ROOT/'index.html').read_text(encoding='utf-8'))
+    resource_groups = ''.join(str(group) for group in site_home.select('footer details.footer-seo'))
+    cols = ''.join(
+        '<div><h2>'+title+'</h2>'+''.join(link(*item) for item in items)
+        +(resource_groups if index == 1 else '')+'</div>'
+        for index,(title,items) in enumerate(columns)
+    )
     if family:
         slug = path.relative_to(ROOT).parts[0]
         cols += '<div><h2>'+family+'</h2>'+link('/'+slug+'/', 'Product overview')+link('/'+slug+'/compare/','Compare options')+link('/'+slug+'/bye.html','Uninstall feedback')+'</div>'
