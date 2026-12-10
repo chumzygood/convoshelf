@@ -22,6 +22,7 @@ There is no ConvoShelf account or chat-storage server. Folders, tags and saved c
 - [How to find a prompt you asked in a long ChatGPT chat](https://convoshelf.com/find-prompt-in-long-chatgpt-chat/)
 - [How to search your ChatGPT or Claude data export](https://convoshelf.com/search-chatgpt-claude-data-export/)
 - [How to import your ChatGPT or Claude chats into Gemini](https://convoshelf.com/import-chatgpt-claude-chats-into-gemini/)
+- [ChatGPT folders gone after reinstalling an extension? What survives](https://convoshelf.com/chatgpt-folders-gone-after-reinstall/)
 - [ChatGPT turned 4: how to find your first ChatGPT conversation](https://convoshelf.com/find-first-chatgpt-conversation/)
 - [How to delete your Grok chat history (and keep a copy first)](https://convoshelf.com/delete-grok-chat-history/)
 - [ChatGPT timestamps: how to see when a message was sent](https://convoshelf.com/chatgpt-message-timestamps/)
