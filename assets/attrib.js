@@ -9,7 +9,12 @@
        reddit_organic : utm_source=reddit AND (utm_campaign=b3_reddit OR utm_medium=organic)
        reddit_ads  : utm_campaign=cs20_reddit_ads OR utm_medium=paid_social OR any other utm_source=reddit
        youtube_ads : utm_source=youtube OR gclid present
-       organic     : everything else */
+       organic     : everything else
+   - v20261220b: loads the Google Ads tag (gtag.js AW-17717235701) on every page that includes attrib.js
+     and fires the Google Ads conversion 'ConvoShelf Store Install Click' (send_to AW-17717235701/EuYZCKymjtEdEPWfnoBC)
+     once per click on a ConvoShelf install link (Chrome Web Store hjlbelfgmmhiimpcppljhlgeeiblakgj,
+     Edge Add-ons fhgkokbjckplpncaocdibflmklkocnj, Firefox AMO addon/convoshelf). Fire-and-forget: never delays or blocks navigation.
+     Links to the WA Folders / Typed & Kept listings are not counted. */
 (function () {
   'use strict';
   var KEY = 'hb_utm', GKEY = 'hb_gclid', TTL = 6048e5, NAMES = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'ref'];
@@ -52,6 +57,37 @@
   function count(name) {
     try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: name, title: site + ' ' + name, event: true }); } catch (e) {}
   }
+  /* Google Ads conversion tag (GB-181 H2) */
+  var AW_ID = 'AW-17717235701', AW_SEND_TO = 'AW-17717235701/EuYZCKymjtEdEPWfnoBC';
+  function loadAdsTag() {
+    try {
+      window.dataLayer = window.dataLayer || [];
+      if (typeof window.gtag !== 'function') { window.gtag = function () { window.dataLayer.push(arguments); }; }
+      window.gtag('js', new Date());
+      window.gtag('config', AW_ID);
+      if (!document.querySelector('script[src*="googletagmanager.com/gtag/js?id=' + AW_ID + '"]')) {
+        var t = document.createElement('script'); t.async = true;
+        t.src = 'https://www.googletagmanager.com/gtag/js?id=' + AW_ID;
+        (document.head || document.documentElement).appendChild(t);
+      }
+    } catch (e) {}
+  }
+  function isStoreInstall(a) {
+    var u; try { u = new URL(a.href, location.href); } catch (e) { return false; }
+    var h = u.hostname.replace(/^www\./, ''), p = u.pathname;
+    if (h === 'chromewebstore.google.com' || h === 'chrome.google.com') return p.indexOf('/hjlbelfgmmhiimpcppljhlgeeiblakgj') !== -1;
+    if (h === 'microsoftedge.microsoft.com') return p.indexOf('/fghgkokbjckplpncaocdibflmklkocnj') !== -1;
+    if (h === 'addons.mozilla.org') return /\/addon\/convoshelf(\/|$)/.test(p);
+    return false;
+  }
+  function adsConversion(ev) {
+    try {
+      if (ev.type === 'auxclick' ? ev.button !== 1 : (ev.button !== undefined && ev.button !== 0)) return;
+      var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+      if (!a || !isStoreInstall(a)) return;
+      if (typeof window.gtag === 'function') window.gtag('event', 'conversion', { send_to: AW_SEND_TO, transport_type: 'beacon' });
+    } catch (e) {}
+  }
   function all() { var l = document.querySelectorAll('a[href]'); for (var i = 0; i < l.length; i++) tag(l[i]); }
   function onEvt(ev) {
     var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null; if (!a) return;
@@ -62,6 +98,9 @@
     }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', all); else all();
+  loadAdsTag();
+  document.addEventListener('click', adsConversion, true);
+  document.addEventListener('auxclick', adsConversion, true);
   document.addEventListener('mousedown', onEvt, true);
   document.addEventListener('touchstart', onEvt, true);
   document.addEventListener('click', onEvt, true);
