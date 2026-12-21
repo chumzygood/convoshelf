@@ -4,9 +4,10 @@
    - Adds those params (or a default page tag) to links going to chromewebstore.google.com and buy.polar.sh checkout links.
    - Counts GoatCounter events: click-cws-install, click-polar-checkout (event=true).
    - v20261220: each Chrome Web Store install click ALSO fires a source-tagged event
-       click-cws-install/youtube_ads | click-cws-install/reddit_ads | click-cws-install/organic
+       click-cws-install/youtube_ads | click-cws-install/reddit_ads | click-cws-install/reddit_organic | click-cws-install/organic
      classified from the active or stored utm_source / utm_medium / utm_campaign (and gclid):
-       reddit_ads  : utm_campaign=cs20_reddit_ads OR utm_medium=paid_social OR utm_source=reddit
+       reddit_organic : utm_source=reddit AND (utm_campaign=b3_reddit OR utm_medium=organic)
+       reddit_ads  : utm_campaign=cs20_reddit_ads OR utm_medium=paid_social OR any other utm_source=reddit
        youtube_ads : utm_source=youtube OR gclid present
        organic     : everything else */
 (function () {
@@ -42,7 +43,9 @@
   }
   function source() {
     var so = String(saved.utm_source || '').toLowerCase(), m = String(saved.utm_medium || '').toLowerCase(), c = String(saved.utm_campaign || '').toLowerCase();
-    if (c === 'cs20_reddit_ads' || m === 'paid_social' || so === 'reddit') return 'reddit_ads';
+    if (c === 'cs20_reddit_ads' || m === 'paid_social') return 'reddit_ads';
+    if (so === 'reddit' && (c === 'b3_reddit' || m === 'organic')) return 'reddit_organic';
+    if (so === 'reddit') return 'reddit_ads';
     if (so === 'youtube' || gclid) return 'youtube_ads';
     return 'organic';
   }
