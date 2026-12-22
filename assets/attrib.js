@@ -1,4 +1,4 @@
-/* attrib.js v20261220 - zero-cost attribution (utm passthrough + GoatCounter click events).
+/* attrib.js v20261222 (was v20261220) - zero-cost attribution (utm passthrough + GoatCounter click events).
    - Stores incoming utm_* (and ref) params in localStorage for 7 days (first-party, no cookies, no personal data).
      Also remembers a Google Ads click id (gclid) for the same 7 days, so YouTube ad clicks stay classified after navigation.
    - Adds those params (or a default page tag) to links going to chromewebstore.google.com and buy.polar.sh checkout links.
@@ -34,13 +34,16 @@
   function kind(u) {
     if (u.hostname === 'chromewebstore.google.com' || u.hostname === 'chrome.google.com') return 'cws';
     if (u.hostname === 'buy.polar.sh' || (u.hostname === 'polar.sh' && /^\/(checkout|buy)/.test(u.pathname))) return 'polar';
+    /* v20261222: ConvoShelf Edge Add-ons and Firefox AMO install links get the same UTM passthrough as Chrome Web Store links */
+    if (u.hostname.replace(/^www\./, '') === 'microsoftedge.microsoft.com' && u.pathname.indexOf('/fghgkokbjckplpncaocdibflmklkocnj') !== -1) return 'edge';
+    if (u.hostname.replace(/^www\./, '') === 'addons.mozilla.org' && /\/addon\/convoshelf(\/|$)/.test(u.pathname)) return 'firefox';
     return '';
   }
   function tag(a) {
     var u; try { u = new URL(a.href, location.href); } catch (e) { return ''; }
     var k = kind(u); if (!k) return '';
     if (!u.searchParams.has('utm_source')) {
-      var p = Object.keys(saved).length ? saved : { utm_source: site, utm_medium: 'site', utm_campaign: slug(), utm_content: k === 'cws' ? 'install' : 'checkout' };
+      var p = Object.keys(saved).length ? saved : { utm_source: site, utm_medium: 'site', utm_campaign: slug(), utm_content: k === 'polar' ? 'checkout' : 'install' };
       Object.keys(p).forEach(function (n) { if (!u.searchParams.has(n)) u.searchParams.set(n, p[n]); });
       a.href = u.toString();
     }
@@ -93,12 +96,16 @@
     var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null; if (!a) return;
     var k = tag(a);
     if (k && ev.type === 'click') {
-      count(k === 'cws' ? 'click-cws-install' : 'click-polar-checkout');
-      if (k === 'cws') count('click-cws-install/' + source());
+      if (k === 'cws') { count('click-cws-install'); count('click-cws-install/' + source()); }
+      else if (k === 'polar') count('click-polar-checkout');
+      /* edge/firefox: UTM tagging only; GoatCounter click events stay as before (data-goatcounter-click attributes) */
     }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', all); else all();
-  loadAdsTag();
+  /* v20261222: the privacy-first export viewer (/tools/chatgpt-json-viewer/) does not load the Google Ads tag.
+     GoatCounter, UTM passthrough and install-click counting are unchanged there; every other page still loads the Ads tag. */
+  var noAds = /^\/tools\/chatgpt-json-viewer(\/|$)/.test(location.pathname.replace(/\/index\.html$/, '/'));
+  if (!noAds) loadAdsTag();
   document.addEventListener('click', adsConversion, true);
   document.addEventListener('auxclick', adsConversion, true);
   document.addEventListener('mousedown', onEvt, true);

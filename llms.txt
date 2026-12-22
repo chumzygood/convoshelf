@@ -15,6 +15,8 @@
 - [How to delete multiple ChatGPT chats](https://convoshelf.com/delete-multiple-chatgpt-chats/)
 - [All guides](https://convoshelf.com/guides/)
 - [ConvoShelf Pro](https://convoshelf.com/pro/)
+- [AI chat organizers compared](https://convoshelf.com/compare/)
+- [Free ChatGPT & Claude conversations.json viewer](https://convoshelf.com/tools/chatgpt-json-viewer/)
 
 ## Stores
 - [Chrome Web Store](https://chromewebstore.google.com/detail/hjlbelfgmmhiimpcppljhlgeeiblakgj)

@@ -1,0 +1,59 @@
+/* convoshelf.com/tools/chatgpt-json-viewer/ - page styles (kept outside <style> because tools/site_layout.py removes inline style tags) */
+.jv-drop{border:2px dashed #a5b4fc;border-radius:14px;padding:28px 20px;text-align:center;background:#f5f7ff;margin:18px 0}
+.jv-drop.over{background:#e0e7ff;border-color:#4f46e5}
+.jv-drop p{margin:6px 0}
+.jv-file-label{display:inline-block;cursor:pointer}
+.jv-file-label input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}
+.jv-file-label .button{display:inline-block}
+.jv-file-label input:focus-visible + .button{outline:3px solid #4f46e5;outline-offset:2px}
+.jv-privacy{display:inline-flex;gap:6px;align-items:center;font-weight:600;color:#065f46;background:#ecfdf5;border:1px solid #a7f3d0;border-radius:999px;padding:4px 12px;font-size:14px}
+.jv-status{margin:12px 0;padding:10px 14px;border-radius:10px;background:#f3f4f6}
+.jv-status.error{background:#fef2f2;color:#991b1b;border:1px solid #fecaca}
+.jv-status.warn{background:#fffbeb;color:#92400e;border:1px solid #fde68a}
+.jv-toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}
+.jv-toolbar input[type=search]{flex:1 1 240px;min-width:0;font:inherit;padding:10px 12px;border:1px solid #cbd5e1;border-radius:10px}
+.jv-secondary{font:inherit;font-weight:600;padding:9px 14px;border-radius:10px;border:1px solid #cbd5e1;background:#fff;color:#1f2937;cursor:pointer}
+.jv-secondary:hover{background:#f3f4f6}
+.jv-grid{display:grid;grid-template-columns:minmax(240px,340px) 1fr;gap:18px;align-items:start}
+.jv-list{list-style:none;margin:0;padding:0;max-height:72vh;overflow:auto;border:1px solid #e5e7eb;border-radius:12px}
+.jv-list li{border-bottom:1px solid #f1f5f9}
+.jv-item{display:block;width:100%;text-align:left;background:none;border:0;padding:10px 12px;cursor:pointer;font:inherit;color:inherit}
+.jv-item:hover{background:#f8fafc}
+.jv-item.active{background:#eef2ff;box-shadow:inset 3px 0 0 #4f46e5}
+.jv-item-title{display:block;font-weight:600}
+.jv-item-meta{display:block;font-size:13px;color:#6b7280}
+.jv-item-snippet{display:block;font-size:13px;color:#4b5563;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.jv-empty{padding:14px;color:#6b7280}
+.jv-thread{border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;min-height:200px;min-width:0}
+.jv-thread-title{margin-top:0}
+.jv-thread-meta{font-size:14px}
+.jv-actions{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px}
+.jv-msg{border-radius:12px;padding:10px 14px;margin:10px 0}
+.jv-role-user{background:#eef2ff}
+.jv-role-assistant{background:#f8fafc;border:1px solid #e5e7eb}
+.jv-role-other{background:#fafaf9;border:1px dashed #d6d3d1}
+.jv-msg-head{display:flex;gap:10px;align-items:baseline;font-size:14px;margin-bottom:4px}
+.jv-msg-head time{font-size:13px}
+.jv-msg-body{white-space:pre-wrap;overflow-wrap:anywhere}
+.jv-msg-body mark,.jv-item mark,.jv-thread-title mark{background:#fde68a;color:inherit;padding:0 1px;border-radius:2px}
+.jv-back{display:none}
+.jv-cta{margin:22px 0;padding:18px 20px;border-radius:14px;background:#eef2ff;border:1px solid #c7d2fe}
+.jv-cta h2{margin-top:0}
+.jv-steps{padding-left:20px}
+.jv-vh{position:absolute;left:-9999px}
+@media (max-width:799px){
+ .jv-grid{grid-template-columns:1fr}
+ .jv-list{max-height:50vh}
+ .jv-app.has-open .jv-side{display:none}
+ .jv-app:not(.has-open) .jv-thread{display:none}
+ .jv-app.has-open .jv-back{display:inline-block;margin-bottom:10px}
+ .jv-drop{padding:20px 14px}
+}
+/* V1 phone overflow fix (2026-12-22): let the list column shrink so one-line snippets ellipsize instead of widening the page */
+.jv-grid > *{min-width:0}
+.jv-side{min-width:0}
+.jv-item,.jv-item-snippet{max-width:100%}
+/* V4 selected item meta contrast */
+.jv-item.active .jv-item-meta{color:#4b5563}
+/* V3 programmatically focused thread heading shows no ring unless keyboard-focused via :focus-visible */
+.jv-thread-title:focus:not(:focus-visible){outline:none}

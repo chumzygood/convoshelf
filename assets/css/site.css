@@ -216,3 +216,15 @@ dt{font-weight:700;color:var(--ink);margin-top:1rem}dd{margin:.25rem 0 1.1rem}
 .watch-later{--brand:#681919;--deep:#681919;--tint:#fff1f1}
 .bar>.brand~a:last-of-type:not(.button){display:inline-flex;align-items:center;min-height:44px;margin-left:auto;font-size:.88rem}
 .kit-signup{--ks-btn:#4f46e5}
+
+/* Stacked comparison cards for /compare/ and /compare/superpower-chatgpt-alternative/ (2026-12-22 UI fix).
+   Scoped to .table-wrap.cmp-stack; labels come from each cell's data-c. Runs up to 900px so the 768px tablet width stacks too. */
+@media (max-width:900px){
+ .table-wrap.cmp-stack{overflow:visible}
+ .table-wrap.cmp-stack table,.table-wrap.cmp-stack tbody{display:block;width:100%;min-width:0;max-width:none}
+ .table-wrap.cmp-stack tr:first-child{display:none}
+ .table-wrap.cmp-stack tr{display:block;border-bottom:1px solid var(--line);padding:.4rem 0 .6rem}
+ .table-wrap.cmp-stack th[scope=row]{display:block;width:100%;max-width:none;background:transparent;font-size:1.05em;box-sizing:border-box}
+ .table-wrap.cmp-stack td{display:block;width:100%;max-width:none;padding:.2rem 0;box-sizing:border-box;overflow-wrap:anywhere}
+ .table-wrap.cmp-stack td::before{content:attr(data-c) ": ";font-weight:650}
+}

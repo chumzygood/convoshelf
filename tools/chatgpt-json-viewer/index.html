@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Free ChatGPT &amp; Claude conversations.json Viewer | ConvoShelf</title>
+<meta content="Open your ChatGPT or Claude data export (conversations.json or the ZIP) in your browser. Search every conversation and download Markdown. Free, no login, and the file never leaves your computer." name="description"/>
+<link href="https://convoshelf.com/tools/chatgpt-json-viewer/" rel="canonical"/>
+<link href="/favicon.png" rel="icon"/>
+<meta content="#4f46e5" name="theme-color"/>
+<meta content="website" property="og:type"/>
+<meta content="Free ChatGPT &amp; Claude conversations.json Viewer | ConvoShelf" property="og:title"/>
+<meta content="Open your ChatGPT or Claude data export (conversations.json or the ZIP) in your browser. Search every conversation and download Markdown. Free, no login, and the file never leaves your computer." property="og:description"/>
+<meta content="https://convoshelf.com/tools/chatgpt-json-viewer/" property="og:url"/>
+<meta content="https://convoshelf.com/og-2026-11-29.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="ConvoShelf: folders and search for ChatGPT, Claude, Gemini and Grok. Free plan; Pro is $4.99 once." property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://convoshelf.com/og-2026-11-29.jpg" name="twitter:image"/>
+<meta content="Free ChatGPT &amp; Claude conversations.json Viewer | ConvoShelf" name="twitter:title"/>
+<meta content="Open your ChatGPT or Claude data export (conversations.json or the ZIP) in your browser. Search every conversation and download Markdown. Free, no login, and the file never leaves your computer." name="twitter:description"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Free ChatGPT & Claude conversations.json Viewer","url":"https://convoshelf.com/tools/chatgpt-json-viewer/","description":"Free browser tool that opens a ChatGPT or Claude data export (conversations.json or the ZIP), searches the conversations and converts them to Markdown. Files are processed locally in the browser.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Toolshed","url":"https://convoshelf.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is my ChatGPT or Claude export uploaded anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. The file is read and unpacked by your own browser on your computer. This page does not send the file or its contents to any server, and it needs no login."}},{"@type":"Question","name":"Which files can I open?","acceptedAnswer":{"@type":"Answer","text":"The conversations.json file from a ChatGPT or Claude data export, or the ZIP file the export came in. Newer ChatGPT exports that split conversations into files named conversations-000.json and so on can be opened from the ZIP."}},{"@type":"Question","name":"How do I get my ChatGPT or Claude export?","acceptedAnswer":{"@type":"Answer","text":"ChatGPT and Claude both let you request a copy of your data from their settings. The download is usually a ZIP file that contains conversations.json."}},{"@type":"Question","name":"Can I save a conversation as Markdown?","acceptedAnswer":{"@type":"Answer","text":"Yes. Open a conversation and choose Download this chat as Markdown, or use Download all as Markdown to save every conversation, or only the ones that match your search, in one file."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ConvoShelf","item":"https://convoshelf.com/"},{"@type":"ListItem","position":2,"name":"conversations.json viewer","item":"https://convoshelf.com/tools/chatgpt-json-viewer/"}]}</script>
+
+<link href="/assets/css/site.css?v=20261222" rel="stylesheet"/></head>
+<body>
+<a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="bar"><a class="brand" href="/"><img alt="" height="32" src="/icon.png" width="32"/>ConvoShelf</a><nav aria-label="Primary"><a href="/features/">Features</a><a href="/compare/">Compare</a><a href="/guides/">Guides</a><a href="/pro/">Pro</a><a href="/faq.html">FAQ</a></nav><a class="button arrow dark" data-goatcounter-click="install" href="https://chromewebstore.google.com/detail/hjlbelfgmmhiimpcppljhlgeeiblakgj?utm_source=convoshelf-site&amp;utm_medium=referral&amp;utm_campaign=tools-chatgpt-json-viewer">Add to Chrome</a><details class="menu"><summary>Menu</summary><nav aria-label="Primary"><a href="/features/">Features</a><a href="/compare/">Compare</a><a href="/guides/">Guides</a><a href="/pro/">Pro</a><a href="/faq.html">FAQ</a></nav></details></div></header><main class="doc feature-page" id="main"><div class="reading"><nav aria-label="Breadcrumb" class="crumbs"><a href="/">ConvoShelf</a></nav>
+<h1>ChatGPT &amp; Claude conversations.json Viewer &amp; Markdown Converter</h1>
+<p class="answer">Open the <code>conversations.json</code> file, or the ZIP, from your ChatGPT or Claude data export. You can search every conversation, read it in order, and download it as Markdown. It is free and needs no login.</p>
+<p><span class="jv-privacy">Processed on your device only · nothing is uploaded</span></p>
+<div class="jv-drop" id="jv-drop">
+<p><label class="jv-file-label"><input accept=".json,.zip,application/json,application/zip,application/x-zip-compressed" id="jv-file" multiple="" type="file"/><span class="button">Choose export file</span></label></p>
+<p>or drop the <code>conversations.json</code> file or the export ZIP here</p>
+<p class="muted" style="font-size:14px">Works with ChatGPT exports (including newer exports split into conversations-000.json and similar files) and Claude exports.</p>
+</div>
+<p aria-live="polite" class="jv-status" hidden="" id="jv-status" role="status"></p>
+<section aria-label="Conversations" class="jv-app" hidden="" id="jv-app">
+<div class="jv-toolbar">
+<label class="jv-vh" for="jv-search">Search conversations</label>
+<input autocomplete="off" id="jv-search" placeholder="Search titles and message text" type="search"/>
+<button class="jv-secondary" id="jv-export-all" type="button">Download all as Markdown</button>
+<button class="jv-secondary" id="jv-reset" type="button">Open another file</button>
+</div>
+<p class="muted" id="jv-summary"></p>
+<p aria-live="polite" class="muted" id="jv-count"></p>
+<div class="jv-grid">
+<div class="jv-side"><ul aria-label="Conversation list" class="jv-list" id="jv-list"></ul></div>
+<div>
+<button class="jv-secondary jv-back" id="jv-back" type="button">← All conversations</button>
+<div aria-live="polite" class="jv-thread" id="jv-thread"></div>
+</div>
+</div>
+</section>
+<aside class="jv-cta" hidden="" id="jv-cta">
+<h2>Keep these chats organized</h2>
+<p>ConvoShelf adds folders and search across ChatGPT, Claude, Gemini and Grok, and can import this export into folders. Free plan; Pro is $4.99 once.</p>
+<p><a class="cta" data-goatcounter-click="install-json-viewer-cta" href="https://chromewebstore.google.com/detail/hjlbelfgmmhiimpcppljhlgeeiblakgj?utm_source=convoshelf-site&amp;utm_medium=referral&amp;utm_campaign=tools-chatgpt-json-viewer">Add ConvoShelf to Chrome, free</a> <span class="muted" style="font-size:15px">Also on <a data-goatcounter-click="install-firefox" href="https://addons.mozilla.org/firefox/addon/convoshelf/?utm_source=convoshelf-site&amp;utm_medium=referral&amp;utm_campaign=tools-chatgpt-json-viewer">Firefox</a> and <a data-goatcounter-click="install-edge" href="https://microsoftedge.microsoft.com/addons/detail/convoshelf-folders-sear/fghgkokbjckplpncaocdibflmklkocnj?utm_source=convoshelf-site&amp;utm_medium=referral&amp;utm_campaign=tools-chatgpt-json-viewer">Edge</a>.</span></p>
+</aside>
+<h2>How to use it</h2>
+<ol class="jv-steps">
+<li>Request your data export from ChatGPT or Claude and download the ZIP when it arrives.</li>
+<li>Choose the ZIP, or unzip it and choose <code>conversations.json</code>.</li>
+<li>Search for a word or phrase, open a conversation, and download it as Markdown. Use <strong>Download all as Markdown</strong> to save every conversation, or only the matches, in one file.</li>
+</ol>
+<h2>Privacy</h2>
+<p>The file is read with your browser's own file APIs and unpacked in this tab. The page does not upload it, does not store it, and does not need an account. Closing or reloading the tab clears it. Anonymous page statistics count visits and button use only, never file contents or search words. See the <a href="/privacy.html">privacy policy</a>.</p>
+<h2>FAQ</h2>
+<h3>Is my ChatGPT or Claude export uploaded anywhere?</h3>
+<p>No. The file is read and unpacked by your own browser on your computer. This page does not send the file or its contents to any server, and it needs no login.</p>
+<h3>Which files can I open?</h3>
+<p>The <code>conversations.json</code> file from a ChatGPT or Claude data export, or the ZIP file the export came in. Newer ChatGPT exports that split conversations into files named <code>conversations-000.json</code> and so on can be opened from the ZIP.</p>
+<h3>How do I get my ChatGPT or Claude export?</h3>
+<p>ChatGPT and Claude both let you request a copy of your data from their settings. The download is usually a ZIP file that contains <code>conversations.json</code>. See <a href="/back-up-claude-chats/">how to back up and export Claude chats</a> and <a href="/chatgpt-data-export-incomplete-zip/">what to do if a ChatGPT data export ZIP is incomplete</a>.</p>
+<h3>Can I save a conversation as Markdown?</h3>
+<p>Yes. Open a conversation and choose <strong>Download this chat as Markdown</strong>, or use <strong>Download all as Markdown</strong> to save every conversation, or only the ones that match your search, in one file.</p>
+<section class="related"><h2>Related guides</h2><ul>
+<li><a href="/back-up-claude-chats/">Back up and export Claude chats</a></li>
+<li><a href="/chatgpt-classic-retiring/">ChatGPT Classic retiring: save your chats</a></li>
+<li><a href="/search-chatgpt-and-claude-chats/">Search ChatGPT and Claude chats</a></li>
+<li><a href="/compare/">Best AI chat organizers compared</a></li>
+</ul></section>
+</div></main><footer class="site-footer"><div class="foot-inner"><div class="foot-top"><div><a class="brand" href="/"><img alt="" height="32" loading="lazy" src="/icon.png" width="32"/>ConvoShelf</a><p>ConvoShelf by Toolshed</p></div><div class="foot-links"><div><h2>Product</h2><a href="/features/">Features</a><a href="/why-convoshelf/">Why ConvoShelf</a><a href="/pro/">Pro</a><a href="/#release">Release notes</a></div><div><h2>Resources</h2><a href="/guides/">Guides</a><a href="/compare/">Compare</a><a href="/convoshelf-vs-chatfolders/">ConvoShelf vs ChatFolders</a><a href="/faq.html">FAQ</a><details class="footer-seo"><summary>More comparisons</summary><a href="/compare.html">AI chat organizer comparison</a><a href="/chatgpt-folders-extension/">ChatGPT folders extensions compared</a><a href="/chatgpt-folders-firefox-edge/">ChatGPT folders on Firefox and Edge</a></details><details class="footer-seo"><summary>Quick how-to guides</summary><a href="/how-to-organize-chatgpt-chats/">Organize ChatGPT chats into folders</a><a href="/back-up-claude-chats/">Back up and export Claude chats</a><a href="/export-claude-chat/">Export a Claude chat</a><a href="/export-gemini-chat/">Export a Gemini chat</a><a href="/export-chatgpt-conversation/">Export a ChatGPT conversation</a><a href="/delete-grok-chat-history/">Delete or back up Grok chat history</a><a href="/chatgpt-nested-folders/">ChatGPT nested folders</a><a href="/search-chatgpt-and-claude-chats/">Search ChatGPT and Claude chats</a><a href="/delete-multiple-chatgpt-chats/">Delete multiple ChatGPT chats</a></details></div><div><h2>Support</h2><a href="/privacy.html">Privacy</a><a href="mailto:toolshed+convoshelf@mail.grokbot.com">Email</a><a href="/pt-br/guias/">Português (Brasil)</a></div></div></div><div class="foot-base"><p>Not affiliated with OpenAI, Anthropic, Google or xAI. ChatGPT, Claude, Gemini and Grok are trademarks of their owners.</p></div></div></footer>
+<link href="/tools/chatgpt-json-viewer/viewer.css?v=20261222" rel="stylesheet"/>
+<script defer="" src="/tools/chatgpt-json-viewer/viewer.js"></script>
+<script defer="" src="/assets/attrib.js?v=20261222"></script>
+<script data-goatcounter="https://convoshelf.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body>
+</html>
