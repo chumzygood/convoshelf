@@ -12,7 +12,7 @@
   };
   var P = {
     wa: { name: "WA Folders", magnet: "wa-morning-digest", support: "toolshed+wafolders@mail.grokbot.com", privacy: "https://wafolders.com/privacy.html", guide: "https://wafolders.com/free/morning-digest/guide/" },
-    cs: { name: "ConvoShelf", magnet: "cs-ai-chat-checklist", support: "toolshed+convoshelf@mail.grokbot.com", privacy: "https://convoshelf.com/privacy.html", guide: "https://convoshelf.com/free/ai-chat-checklist/guide/" },
+    cs: { name: "ConvoShelf", magnet: "cs-ai-chat-checklist", support: "support@convoshelf.com", privacy: "https://convoshelf.com/privacy.html", guide: "https://convoshelf.com/free/ai-chat-checklist/guide/" },
     tk: { name: "Typed & Kept", magnet: "tk-form-recovery-cheat-sheet", support: "toolshed+typedandkept@mail.grokbot.com", privacy: "https://typedandkept.app/privacy.html", guide: "https://typedandkept.app/free/form-recovery-cheat-sheet/guide/" }
   };
   var T = {
