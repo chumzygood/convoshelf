@@ -2,188 +2,88 @@
 <html lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width,initial-scale=1" name="viewport"/>
-<title>Multi-AI Roundtable: ChatGPT vs Claude vs Gemini vs Grok</title>
-<meta name="description" content="Ask ChatGPT, Claude, Gemini &amp; Grok at once and watch them debate in your own tabs. No API keys. Free core plan + 3-day trial ($4.99 once)."/>
+<title>Multi-AI Roundtable for ChatGPT, Claude, Gemini and Grok</title>
+<meta name="description" content="Compare answers from 2–4 AIs over 1–3 rounds in your signed-in tabs. By default you review and confirm each prompt before it is sent. Optional Auto-send sends each turn for you."/>
 <link rel="canonical" href="https://convoshelf.com/ai-roundtable/"/>
 <link href="/favicon.png" rel="icon"/>
-<meta content="#4f46e5" name="theme-color"/>
+<meta content="#f8f7f4" name="theme-color"/>
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="ConvoShelf"/>
-<meta property="og:title" content="Multi-AI Roundtable: ChatGPT vs Claude vs Gemini vs Grok">
-<meta property="og:description" content="Ask ChatGPT, Claude, Gemini &amp; Grok at once and watch them debate in your own tabs. No API keys. Free core plan + 3-day trial ($4.99 once).">
+<meta property="og:title" content="Multi-AI Roundtable for ChatGPT, Claude, Gemini and Grok">
+<meta property="og:description" content="Compare answers from 2–4 AIs over 1–3 rounds in your signed-in tabs. By default you review and confirm each prompt before it is sent. Optional Auto-send sends each turn for you.">
 <meta property="og:url" content="https://convoshelf.com/ai-roundtable/"/>
 <meta property="og:image" content="https://convoshelf.com/assets/images/v2/roundtable-light.png"/>
 <meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:title" content="Multi-AI Roundtable: ChatGPT vs Claude vs Gemini vs Grok">
-<meta name="twitter:description" content="Ask ChatGPT, Claude, Gemini &amp; Grok at once and watch them debate in your own tabs. No API keys. Free core plan + 3-day trial ($4.99 once).">
+<meta name="twitter:title" content="Multi-AI Roundtable for ChatGPT, Claude, Gemini and Grok">
+<meta name="twitter:description" content="Compare answers from 2–4 AIs over 1–3 rounds in your signed-in tabs. By default you review and confirm each prompt before it is sent. Optional Auto-send sends each turn for you.">
 <meta name="twitter:image" content="https://convoshelf.com/assets/images/v2/roundtable-light.png"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ConvoShelf 2.1 — Multi-AI Roundtable","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Firefox, Edge (desktop)","url":"https://convoshelf.com/ai-roundtable/","description":"Run a structured 1–3 round AI Roundtable across ChatGPT, Claude, Gemini and Grok in your own signed-in browser tabs. Debate & Stress-Test, Parallel Compare, Build & Refine, or Fact-Check with live transcript and Save to Folder. Zero API keys; 3-day free trial; $4.99 one-time Pro.","offers":[{"@type":"Offer","name":"Free plan + 3-day Cross-AI trial","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"ConvoShelf Pro (one-time)","price":"4.99","priceCurrency":"USD"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How does the ConvoShelf Multi-AI Roundtable Chrome extension work?","acceptedAnswer":{"@type":"Answer","text":"Open the Roundtable tab in the ConvoShelf side panel, enter your topic or question, pick 2 to 4 models (ChatGPT, Claude, Gemini, Grok), select a mode (Debate & Stress-Test, Parallel Compare, Build & Refine, or Fact-Check) and 1–3 rounds, then click Start Roundtable. ConvoShelf orchestrates your own signed-in tabs, streams every reply into one live transcript, and lets you save the transcript into any ConvoShelf folder."}},{"@type":"Question","name":"Can I review each prompt before it is sent to ChatGPT, Claude, Gemini or Grok?","acceptedAnswer":{"@type":"Answer","text":"Yes. By default, Auto-send is off so you can review each turn before sending. You can also check Auto-send each turn for hands-free rounds and stop anytime."}},{"@type":"Question","name":"Does Multi-AI Roundtable need API keys or a monthly fee?","acceptedAnswer":{"@type":"Answer","text":"No. It uses your already-signed-in AI tabs, with zero API keys and zero new browser permissions. Your data stays in your browser by default — no ConvoShelf account, no API keys. It includes a 3-day free trial, then unlocks forever with ConvoShelf Pro for $4.99 one-time."}},{"@type":"Question","name":"Which browsers support Multi-AI Roundtable?","acceptedAnswer":{"@type":"Answer","text":"ConvoShelf supports desktop Chrome, Microsoft Edge and Firefox, and is now available on all three extension stores."}}]}</script>
-<link href="/assets/css/site.css?v=20261130" rel="stylesheet"/>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ConvoShelf", "applicationCategory": "BrowserApplication", "operatingSystem": "Chrome, Firefox, Edge (desktop)", "url": "https://convoshelf.com/ai-roundtable/", "description": "Compare answers from 2–4 AIs over 1–3 rounds in your signed-in tabs. By default you review and confirm each prompt before it is sent. Optional Auto-send sends each turn for you.", "offers": [{"@type": "Offer", "name": "Free plan + 3-day Cross-AI trial", "price": "0", "priceCurrency": "USD"}, {"@type": "Offer", "name": "ConvoShelf Pro (one-time)", "price": "4.99", "priceCurrency": "USD"}]}</script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How does Roundtable send prompts?", "acceptedAnswer": {"@type": "Answer", "text": "By default you review and confirm each prompt before it is sent. Optional Auto-send sends each turn for you."}}, {"@type": "Question", "name": "Which AI sites can I organize?", "acceptedAnswer": {"@type": "Answer", "text": "Save chats from ChatGPT, Claude, Gemini and Grok in shared folders within one browser profile. Perplexity and DeepSeek are optional, read-only connections."}}, {"@type": "Question", "name": "How do I save my first chat?", "acceptedAnswer": {"@type": "Answer", "text": "On a fresh Chrome 2.1.6 install, open an existing ChatGPT or Claude conversation and click “Save this chat”. If you have no folders, ConvoShelf creates “Saved”. Otherwise it uses the first top-level folder. After that, open the launcher and use the + next to a folder."}}, {"@type": "Question", "name": "Can I search my entire history?", "acceptedAnswer": {"@type": "Answer", "text": "Full-text search covers chats you’ve opened, indexed or imported. It doesn’t automatically include every past conversation. You can import ChatGPT, Claude and Grok exports."}}, {"@type": "Question", "name": "Where are my chats stored?", "acceptedAnswer": {"@type": "Answer", "text": "Chats stay in your browser profile by default. No ConvoShelf account is required, and no ConvoShelf server holds your chats. Optional Pro sync is off by default and shares organization and saved prompts through your browser vendor, never transcripts. License checks go to Polar and the default site-fix check fetches settings."}}, {"@type": "Question", "name": "Does Handoff send my message?", "acceptedAnswer": {"@type": "Answer", "text": "Cross-AI Handoff puts the prompt in the target chat for you to review and send. Clipboard copies must be pasted manually."}}, {"@type": "Question", "name": "Is Pro a subscription?", "acceptedAnswer": {"@type": "Answer", "text": "No. Pro is $4.99 once for one person. Free has no time limit and includes a 3-day Cross-AI trial."}}]}</script>
+
+<link href="/assets/css/site.css?v=20261231" rel="stylesheet"/>
+
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://convoshelf.com/#toolshed", "name": "Toolshed", "url": "https://convoshelf.com/", "email": "support@convoshelf.com", "sameAs": ["https://github.com/chumzygood/convoshelf", "https://chromewebstore.google.com/detail/hjlbelfgmmhiimpcppljhlgeeiblakgj", "https://addons.mozilla.org/firefox/addon/convoshelf/", "https://microsoftedge.microsoft.com/addons/detail/convoshelf-folders-sear/fghgkokbjckplpncaocdibflmklkocnj", "https://www.youtube.com/@HowardsBrowserTools"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ConvoShelf", "item": "https://convoshelf.com/"}, {"@type": "ListItem", "position": 2, "name": "Multi-AI Roundtable: ChatGPT vs Claude vs Gemini vs Grok", "item": "https://convoshelf.com/ai-roundtable/"}]}]}</script>
-</head><body>
-<a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="bar"><a class="brand" href="/"><img alt="" height="32" src="/icon.png" width="32"/>ConvoShelf</a><nav aria-label="Primary"><a href="/features/">Features</a><a href="/cross-ai-handoff/">Handoff</a><a href="/ai-roundtable/">Roundtable</a><a href="/compare.html">Compare</a><a href="/guides/">Guides</a><a href="/pro/">Pro</a><a href="/faq.html">FAQ</a></nav><a class="button arrow dark" data-goatcounter-click="install" href="https://chromewebstore.google.com/detail/hjlbelfgmmhiimpcppljhlgeeiblakgj?utm_source=convoshelf-site&amp;utm_medium=referral&amp;utm_campaign=ai-roundtable">Add to Chrome</a><details class="menu"><summary aria-label="Open menu">Menu</summary><nav aria-label="Mobile"><a href="/features/">Features</a><a href="/cross-ai-handoff/">Cross-AI Handoff</a><a href="/ai-roundtable/">AI Roundtable</a><a href="/compare.html">Compare</a><a href="/guides/">Guides</a><a href="/pro/">Pro</a><a href="/business/">Business</a><a href="/faq.html">FAQ</a></nav></details></div></header>
-<main class="doc feature-page rt-page" id="main">
-<style>
-.rt-page .reading{max-width:1120px}
-.rt-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:2.25rem;align-items:center;margin:.25rem 0 2.25rem}
-.rt-copy{min-width:0}
-.rt-copy h1{font-size:clamp(1.9rem,3.4vw,2.75rem);line-height:1.12;margin:.5rem 0 .85rem}
-.rt-lead{font-size:1.08rem;line-height:1.6;margin:0 0 1.15rem;max-width:40ch}
-.rt-actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:0}
-.rt-install{font-size:1.05rem;min-height:52px;padding:.8rem 1.4rem;box-shadow:0 10px 24px rgb(79 70 229 / .28)}
-.rt-stores{margin:.6rem 0 0;font-size:.92rem;color:var(--muted)}
-.rt-stores a{font-weight:600}
-.rt-trust{margin:.7rem 0 0;font-size:.86rem;line-height:1.5;color:#3f4156;font-weight:560}
-.rt-note{margin:.55rem 0 0;font-size:.86rem;line-height:1.5;color:var(--muted)}
-.rt-demo{margin:0;min-width:0}
-.rt-demo video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:14px;border:1px solid #d9d9ea;background:#0f1226;box-shadow:0 18px 44px rgb(31 25 64 / .18)}
-.rt-demo figcaption{margin-top:.5rem;text-align:center;font-size:.82rem;color:var(--muted)}
-.rt-demo-controls{display:flex;justify-content:center;margin-top:.55rem}
-.rt-demo-toggle{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;min-width:44px;min-height:36px;padding:.4rem .95rem;border:2px solid #19192a;border-radius:999px;background:#19192a;color:#fff;font:inherit;font-size:.86rem;font-weight:650;line-height:1.2;cursor:pointer}
-.rt-demo-toggle:hover{background:#2d2b4a;border-color:#2d2b4a}
-.rt-demo-toggle:focus-visible{outline:3px solid #4f46e5;outline-offset:2px}
-.rt-mid,.rt-bottom{border-radius:16px;padding:1.6rem 1.5rem;margin:2.25rem 0;text-align:center}
-.rt-mid{background:var(--tint);border:1px solid #dcd9ff}
-.rt-bottom{background:#15132b;color:#fff}
-.rt-mid h2,.rt-bottom h2{margin:0 0 .6rem;color:var(--ink);font-size:clamp(1.35rem,2.6vw,1.8rem)}
-.rt-mid p,.rt-bottom p{margin:.4rem auto;max-width:62ch;line-height:1.6}
-.rt-bottom h2{color:#fff}
-.rt-bottom p{color:#d7d6ea}
-.rt-bottom .rt-trust{color:#c9c8e6}
-.rt-bottom .rt-stores,.rt-bottom .rt-note{color:#b9b8d6}
-.rt-bottom .rt-stores a{color:#fff}
-.rt-mid .rt-actions,.rt-bottom .rt-actions{justify-content:center;margin-top:1rem}
-.rt-price{font-size:1.05rem}
-@media (max-width:900px){
- .rt-hero{grid-template-columns:1fr;gap:1.25rem}
- .rt-lead{max-width:none}
-}
-@media (max-width:520px){
- .rt-copy h1{font-size:1.75rem}
- .rt-install{width:100%}
- .rt-mid,.rt-bottom{padding:1.25rem 1rem}
-}
-.rt-page .rt-device{margin:.55rem 0 0;font-size:.86rem;line-height:1.4;color:var(--muted)}
-.rt-page .rt-copy-link{display:none;margin:.45rem 0 0;align-items:center;gap:.5rem;flex-wrap:wrap;font-size:.84rem}
-.rt-page .rt-copy-link button{min-height:44px;font-family:inherit;cursor:pointer}
-.rt-page .rt-copy-link [role=status]{overflow-wrap:anywhere}
-.rt-page .rt-pro-offer{display:flex;flex-direction:column;gap:.55rem;margin:.8rem 0 0;padding:.75rem .9rem;border:1px solid #dcd9ff;border-radius:12px;background:var(--tint,#f4f3ff);text-align:left}
-.rt-page .rt-pro-offer p{margin:0;font-size:.9rem;line-height:1.45;color:#29283d}
-.rt-page .rt-pro-offer .button{align-self:flex-start;min-height:40px;padding:.4rem .9rem;font-size:.9rem}
-.rt-page .rt-bottom .rt-device{color:#d7d6ea}
-.rt-page .rt-bottom .rt-copy-link{justify-content:center;color:#d7d6ea}
-.rt-page .rt-bottom .rt-pro-offer{max-width:62ch;margin-left:auto;margin-right:auto;align-items:center;text-align:center}
-.rt-page .rt-bottom .rt-pro-offer .button{align-self:center}
-@media (max-width:700px){
- .rt-page .rt-copy-link{display:flex}
- .rt-page .rt-pro-offer .button{align-self:stretch;min-height:44px}
- main.doc.rt-page{margin-top:.75rem}
- .rt-page .crumbs{margin-bottom:.2rem}
- .rt-page .rt-copy h1{margin:.3rem 0 .55rem}
- .rt-page .rt-lead{font-size:.98rem;line-height:1.45;margin-bottom:.8rem}
- .rt-page .rt-copy .rt-install{min-height:46px;padding:.55rem 1.2rem}
- .rt-page .rt-pro-offer{margin-top:.55rem;padding:.6rem .75rem;gap:.35rem}
-}
-@media (max-width:700px){
- .rt-page .rt-bottom .rt-pro-offer .button{align-self:stretch}
-}
-.rt-page .rt-pro-inline{color:var(--brand,#4f46e5);text-decoration:underline;text-underline-offset:2px}
-@media (max-width:700px){
- .rt-page .rt-copy .rt-copy-link,.rt-page .rt-mid .rt-copy-link,.rt-page .rt-bottom .rt-copy-link{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.35rem .5rem}
- .rt-page .rt-copy-link .button{min-height:44px;padding:.35rem .4rem;font-size:.84rem;line-height:1.2;text-align:center}
- .rt-page .rt-copy .rt-copy-link{text-align:center}
- .rt-page .rt-copy-help{grid-column:1 / -1;font-size:.78rem;line-height:1.3}
- .rt-page .rt-copy-link [role=status]{grid-column:1 / -1}
- .rt-page .rt-copy-link [role=status]:empty{display:none}
-}
-</style>
-<div class="reading">
-<nav aria-label="Breadcrumb" class="crumbs"><a href="/">ConvoShelf</a> / <span>Multi-AI Roundtable</span></nav>
-<section class="rt-hero" aria-labelledby="rt-h1">
-<div class="rt-copy">
-<span class="eyebrow">ConvoShelf 2.1 · Chrome, Edge &amp; Firefox</span>
-<h1 id="rt-h1">Put ChatGPT, Claude, Gemini and Grok in the same room.</h1>
-<p class="rt-lead">Pick 2–4 AIs in the ConvoShelf side panel and let them debate, compare or fact-check your question over 1–3 rounds. Every reply lands in one live transcript you can save to a folder.</p>
-<p class="rt-actions"><a class="cta rt-install" data-goatcounter-click="install" data-rt-position="hero" href="https://chromewebstore.google.com/detail/hjlbelfgmmhiimpcppljhlgeeiblakgj?utm_source=convoshelf-site&amp;utm_medium=referral&amp;utm_campaign=ai-roundtable">Add to Chrome — Free</a></p>
-<p class="rt-device">Install on a computer. ConvoShelf runs in desktop Chrome, Edge or Firefox, not on a phone.</p>
-<p class="rt-copy-link"><button type="button" class="button light" data-rt-copy>Copy this page link</button> <a class="button light rt-email" id="email-desktop-link" data-goatcounter-click="mobile-email-link" href="mailto:?subject=Install%20ConvoShelf%20on%20desktop&amp;body=Open%20this%20link%20on%20your%20computer%20(Chrome%2C%20Edge%2C%20or%20Firefox)%20to%20install%20ConvoShelf%3A%0A%0AChrome%20Web%20Store%3A%20https%3A%2F%2Fchromewebstore.google.com%2Fdetail%2Fhjlbelfgmmhiimpcppljhlgeeiblakgj%3Futm_source%3Dconvoshelf-site%26utm_medium%3Dmobile_email_self%26utm_campaign%3Dmobile_handoff%0AWebsite%3A%20https%3A%2F%2Fconvoshelf.com%2F">Email me the desktop install link</a> <span class="rt-copy-help">Open it on a computer to install.</span> <span role="status"></span></p>
-<div class="rt-pro-offer"><p><strong><a class="rt-pro-inline" data-rt-position="hero" href="/pro/">ConvoShelf Pro</a>: $4.99 once, no subscription.</strong> Unlimited AI Roundtable sessions and Cross-AI Handoffs, nested subfolders, search filters, and redacted export.</p><a class="button light" data-rt-position="hero" href="/pro/">See Pro, $4.99 once</a></div>
-<p class="rt-stores">Also free on <a data-goatcounter-click="install-edge" href="https://microsoftedge.microsoft.com/addons/detail/convoshelf-folders-sear/fghgkokbjckplpncaocdibflmklkocnj?utm_source=convoshelf-site&amp;utm_medium=referral&amp;utm_campaign=ai-roundtable">Microsoft Edge Add-ons</a> and <a data-goatcounter-click="install-firefox" href="https://addons.mozilla.org/firefox/addon/convoshelf/?utm_source=convoshelf-site&amp;utm_medium=referral&amp;utm_campaign=ai-roundtable">Firefox Add-ons</a>.</p>
-<p class="rt-trust">0 new permissions · No ConvoShelf account · No API keys · Your data stays in your browser by default.</p>
-<p class="rt-note">Folders, search and export are free with no time limit. Multi-AI Roundtable includes a 3-day free trial.</p>
-</div>
-<figure class="rt-demo">
-<video autoplay muted loop playsinline preload="metadata" poster="/assets/video/roundtable-demo-poster.webp" width="1280" height="720" aria-label="Silent 15-second demo: ConvoShelf Multi-AI Roundtable runs a 2-round debate between ChatGPT, Claude and Gemini, shows each reply in the live transcript, and saves the transcript to a folder.">
-<source src="/assets/video/roundtable-demo-loop.webm" type="video/webm"/>
-<source src="/assets/video/roundtable-demo-loop.mp4" type="video/mp4"/>
-</video>
-<div class="rt-demo-controls"><button type="button" class="rt-demo-toggle" aria-pressed="false">Pause demo</button></div>
-<figcaption>Multi-AI Roundtable in the ConvoShelf side panel: pick AIs, run the rounds, save the transcript.</figcaption>
-</figure>
-</section>
 
-<div style="max-width:340px;margin:24px auto;aspect-ratio:9/16;border-radius:12px;overflow:hidden;">
-  <iframe width="100%" height="100%" src="https://www.youtube-nocookie.com/embed/yYOYNgB8B_M" title="I Made ChatGPT, Gemini &amp; Grok Debate Each Other — ConvoShelf AI Roundtable" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-</div>
-<p style="text-align:center;font-size:14px;"><a href="https://www.youtube.com/shorts/yYOYNgB8B_M" target="_blank" rel="noopener">Watch on YouTube</a></p>
-<p class="rt-actions" style="justify-content:center;margin:0 0 2.25rem;"><a class="cta rt-install" id="rt-embed-install" data-goatcounter-click="install" href="https://chromewebstore.google.com/detail/hjlbelfgmmhiimpcppljhlgeeiblakgj?utm_source=convoshelf_site&amp;utm_medium=roundtable_embed&amp;utm_campaign=cs_ai_debate_20261229">Add to Chrome — Free</a></p>
+<script defer src="/assets/showcase.js"></script></head>
+<body class="studio">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="bar"><a class="brand" href="/"><img alt="" height="32" src="/icon.png" width="32"/>ConvoShelf</a><nav aria-label="Primary"><a href="/features/">Features</a><a href="/compare/">Compare</a><a href="/guides/">Guides</a><a data-goatcounter-click="free-guide-nav" href="/free/ai-chat-checklist/">Free guide</a><a href="/pro/">Pro</a><a href="/business/">Business</a><a href="/faq.html">FAQ</a></nav><a class="button arrow" data-install="" data-goatcounter-click="install" href="https://chromewebstore.google.com/detail/hjlbelfgmmhiimpcppljhlgeeiblakgj?utm_source=convoshelf-site&amp;utm_medium=referral&amp;utm_campaign=ai-roundtable">Add to Chrome</a>
+<details class="menu"><summary aria-label="Open menu">Menu</summary><nav aria-label="Primary"><a href="/features/">Features</a><a href="/compare/">Compare</a><a href="/guides/">Guides</a><a data-goatcounter-click="free-guide-nav" href="/free/ai-chat-checklist/">Free guide</a><a href="/pro/">Pro</a><a href="/business/">Business</a><a href="/faq.html">FAQ</a></nav></details></div></header>
 
-<h2>See the real Multi-AI Roundtable panel</h2>
-<p>Pick your models, mode and round count in the browser side panel. Review each prompt before sending or toggle optional auto-send, watch the live transcript build, and save to any ConvoShelf folder.</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.25rem;margin:1.25rem 0 1.75rem;align-items:start">
-<figure style="margin:0;text-align:center"><img src="/assets/images/v2/roundtable-light.png" alt="ConvoShelf Multi-AI Roundtable side panel in light mode with ChatGPT and Claude selected in Debate &amp; Stress-Test mode" width="360" height="760" style="max-width:300px;width:100%;height:auto;border-radius:10px;border:1px solid #e5e7eb"/><figcaption class="fine" style="margin-top:.4rem">Light mode: 2–4 AI chips, Roundtable mode, rounds selector, and live transcript.</figcaption></figure>
-<figure style="margin:0;text-align:center"><img src="/assets/images/v2/roundtable-dark.png" alt="ConvoShelf Multi-AI Roundtable side panel in dark mode" width="360" height="760" loading="lazy" style="max-width:300px;width:100%;height:auto;border-radius:10px;border:1px solid #374151"/><figcaption class="fine" style="margin-top:.4rem">Dark mode: accessible high-contrast layout (also localized in 6 languages).</figcaption></figure>
-</div>
+<main id="main">
+<section class="opening wrap page2 rt-hero" id="rt-hero"><div><div class="kicker">Multi-AI Roundtable</div>
+<h1 id="rt-h1">One question.<br><em>Four views.</em></h1><p>Compare answers from 2–4 AIs over 1–3 rounds in your signed-in tabs. By default you review and confirm each prompt before it is sent. Optional Auto-send sends each turn for you.</p>
+<div class="buylinks"><a class="button arrow" data-install data-goatcounter-click="install" href="https://chromewebstore.google.com/detail/hjlbelfgmmhiimpcppljhlgeeiblakgj?utm_source=convoshelf-site&amp;utm_medium=referral&amp;utm_campaign=ai-roundtable">Add to Chrome</a><a href="/pro/" data-rt-position="hero" data-ch-position="hero">Pro · $4.99 once</a></div><div id="install-device-note">Available for <a data-store="Chrome" data-goatcounter-click="install-chrome" href="https://chromewebstore.google.com/detail/hjlbelfgmmhiimpcppljhlgeeiblakgj?utm_source=convoshelf-site&amp;utm_medium=referral&amp;utm_campaign=ai-roundtable">Chrome</a><a data-store="Firefox" data-goatcounter-click="install-firefox" href="https://addons.mozilla.org/firefox/addon/convoshelf/?utm_source=convoshelf-site&amp;utm_medium=referral&amp;utm_campaign=ai-roundtable">Firefox</a><a data-store="Edge" data-goatcounter-click="install-edge" href="https://microsoftedge.microsoft.com/addons/detail/convoshelf-folders-sear/fghgkokbjckplpncaocdibflmklkocnj?utm_source=convoshelf-site&amp;utm_medium=referral&amp;utm_campaign=ai-roundtable">Edge</a></div><div class="mobiletools"><button class="button light" data-rt-copy="" type="button">Copy this page link</button><a class="button light rt-email" data-goatcounter-click="mobile-email-link" href="mailto:?subject=Install%20ConvoShelf%20on%20desktop&amp;body=Open%20this%20link%20on%20your%20computer%20(Chrome%2C%20Edge%2C%20or%20Firefox)%20to%20install%20ConvoShelf%3A%0A%0AChrome%20Web%20Store%3A%20https%3A%2F%2Fchromewebstore.google.com%2Fdetail%2Fhjlbelfgmmhiimpcppljhlgeeiblakgj%3Futm_source%3Dconvoshelf-site%26utm_medium%3Dmobile_email_self%26utm_campaign%3Dmobile_handoff%0AWebsite%3A%20https%3A%2F%2Fconvoshelf.com%2F" id="email-desktop-link">Email me the desktop install link</a><span role="status"></span></div></div>
+<div class="diagram debate"><small>Sample Roundtable &nbsp; / &nbsp; Round 1</small><strong>How should we launch the collection?</strong><div><div><span class="provider"><svg aria-hidden="true" class="ai ai0" viewBox="0 0 24 24"><path transform="rotate(0 12 12)" d="M12 6.1L17.2 9.1V15.3M12 6.1L6.8 9.1V14.9M6.8 9.1V6.8A5.2 5.2 0 0 1 16.6 4.6" fill="none" stroke="currentColor" stroke-width="1.55"/><path transform="rotate(60 12 12)" d="M12 6.1L17.2 9.1V15.3M12 6.1L6.8 9.1V14.9M6.8 9.1V6.8A5.2 5.2 0 0 1 16.6 4.6" fill="none" stroke="currentColor" stroke-width="1.55"/><path transform="rotate(120 12 12)" d="M12 6.1L17.2 9.1V15.3M12 6.1L6.8 9.1V14.9M6.8 9.1V6.8A5.2 5.2 0 0 1 16.6 4.6" fill="none" stroke="currentColor" stroke-width="1.55"/><path transform="rotate(180 12 12)" d="M12 6.1L17.2 9.1V15.3M12 6.1L6.8 9.1V14.9M6.8 9.1V6.8A5.2 5.2 0 0 1 16.6 4.6" fill="none" stroke="currentColor" stroke-width="1.55"/><path transform="rotate(240 12 12)" d="M12 6.1L17.2 9.1V15.3M12 6.1L6.8 9.1V14.9M6.8 9.1V6.8A5.2 5.2 0 0 1 16.6 4.6" fill="none" stroke="currentColor" stroke-width="1.55"/><path transform="rotate(300 12 12)" d="M12 6.1L17.2 9.1V15.3M12 6.1L6.8 9.1V14.9M6.8 9.1V6.8A5.2 5.2 0 0 1 16.6 4.6" fill="none" stroke="currentColor" stroke-width="1.55"/></svg>ChatGPT</span><p>Start with a small pilot.</p></div><div><span class="provider"><svg aria-hidden="true" class="ai ai1" viewBox="0 0 24 24"><path transform="rotate(0 12 12)" d="M11 1L13 0L12.8 13H11Z"/><path transform="rotate(30 12 12)" d="M11 1L13 0L12.8 13H11Z"/><path transform="rotate(60 12 12)" d="M11 1L13 0L12.8 13H11Z"/><path transform="rotate(90 12 12)" d="M11 1L13 0L12.8 13H11Z"/><path transform="rotate(120 12 12)" d="M11 1L13 0L12.8 13H11Z"/><path transform="rotate(150 12 12)" d="M11 1L13 0L12.8 13H11Z"/><path transform="rotate(180 12 12)" d="M11 1L13 0L12.8 13H11Z"/><path transform="rotate(210 12 12)" d="M11 1L13 0L12.8 13H11Z"/><path transform="rotate(240 12 12)" d="M11 1L13 0L12.8 13H11Z"/><path transform="rotate(270 12 12)" d="M11 1L13 0L12.8 13H11Z"/><path transform="rotate(300 12 12)" d="M11 1L13 0L12.8 13H11Z"/><path transform="rotate(330 12 12)" d="M11 1L13 0L12.8 13H11Z"/></svg>Claude</span><p>Interview returning customers.</p></div><div><span class="provider"><svg aria-hidden="true" class="ai ai2" viewBox="0 0 24 24"><path d="M12 0Q13 10 24 12Q14 13 12 24Q10 14 0 12Q10 10 12 0"/></svg>Gemini</span><p>Test two price points.</p></div><div><span class="provider"><svg aria-hidden="true" class="ai ai3" viewBox="0 0 24 24"><path d="M22 2L12 16H8L22 2M20 8A9 9 0 0 1 6 20L1 23L5 17A9 9 0 0 1 17 4L15 6A7 7 0 1 0 18 10Z"/></svg>Grok</span><p>Open a waitlist first.</p></div></div><small>□ &nbsp; Auto-send each turn</small></div></section><div class="assurances"><div class="wrap"><span><svg class="glyph" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M12 6V12L16 14"/></svg>Free plan + 3-day Cross-AI trial</span><span><svg class="glyph" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 3H12L22 13L13 22L2 12ZM7 8H7.1"/></svg>Pro $4.99 one-time</span><span><svg class="glyph" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 10H19V21H5ZM8 10V7A4 4 0 0 1 16 7V10M12 14V17"/></svg>Local-first by default</span><span><svg class="glyph" aria-hidden="true" viewBox="0 0 24 24"><path d="M10 14A6 6 0 1 1 13 17L8 22H3V17ZM17 7H17.1"/></svg>No API keys needed</span></div></div><div id="rt-video">
+<section class="block wrap" id="demos"><div class="kicker">Product demos</div>
+<h2>See it in the browser.</h2>
+<div class="theater">
+<figure>
+<video controls playsinline preload="none" poster="/assets/video/roundtable-demo-poster.jpg" data-video-slot="roundtable" aria-label="Multi-AI Roundtable"><source src="/assets/video/roundtable-demo-loop.mp4" type="video/mp4"><source src="/assets/video/roundtable-demo-loop.webm" type="video/webm"></video><figcaption aria-live="polite">Compare perspectives in your signed-in tabs.</figcaption></figure>
+<div class="playlist" role="group" aria-label="Choose a demo"><button data-video-slot="overview" aria-pressed="false"><svg class="glyph" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3L21 12L6 21Z"/></svg>Product tour</button>
+<button data-video-slot="handoff" aria-pressed="false"><svg class="glyph" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3L21 12L6 21Z"/></svg>Cross-AI Handoff</button>
+<button data-video-slot="roundtable" aria-pressed="true"><svg class="glyph" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3L21 12L6 21Z"/></svg>Multi-AI Roundtable</button>
+<button data-video-slot="search" aria-pressed="false"><svg class="glyph" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3L21 12L6 21Z"/></svg>Local search</button>
+<button data-video-slot="prompts" aria-pressed="false"><svg class="glyph" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3L21 12L6 21Z"/></svg>Prompt library</button>
+<button data-video-slot="folders" aria-pressed="false"><svg class="glyph" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3L21 12L6 21Z"/></svg>Folders</button>
+<button data-video-slot="export" aria-pressed="false"><svg class="glyph" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3L21 12L6 21Z"/></svg>Export</button>
+</div></div><small>Recorded on earlier builds. Controls may look different today.</small></section></div>
+<section class="block wrap" id="rt-mid-h"><div class="kicker">How it works</div>
+<h2>Ask once. Compare the answers.</h2>
+<div class="entry"><strong>Pick your panel</strong><p>Choose 2–4 of ChatGPT, Claude, Gemini and Grok for 1–3 rounds in your signed-in tabs. Follow the live transcript and save it for later. No API keys needed.</p></div>
+<div class="entry"><strong>Debate &amp; Stress-Test</strong><p>Ask each AI to challenge the assumptions in the previous answer. For a draft that needs another pass, choose Build &amp; Refine.</p></div>
+<div class="entry"><strong>Independent + Synthesize</strong><p>Collect separate answers in the first round. Use later rounds to combine ideas and identify trade-offs. Earlier answers can become part of the next prompt.</p></div><p>Chrome Web Store 2.1.6 · Firefox Add-ons 2.4.1 · Microsoft Edge Add-ons 2.4.1</p>
+<div class="buylinks" id="rt-embed-install"><a class="button arrow" data-install data-goatcounter-click="install" href="https://chromewebstore.google.com/detail/hjlbelfgmmhiimpcppljhlgeeiblakgj?utm_source=convoshelf-site&amp;utm_medium=referral&amp;utm_campaign=ai-roundtable">Add to Chrome</a><a href="/features/">Explore all features →</a></div></section>
+<section class="block wrap qa" id="questions"><div class="kicker">FAQ</div>
+<h2>Common questions</h2><div id="faq">
+<details><summary>How does Roundtable send prompts?<svg class="glyph" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12H19M12 5V19"/></svg></summary><p>By default you review and confirm each prompt before it is sent. Optional Auto-send sends each turn for you.</p></details>
 
-<h2>Four Roundtable modes for real decisions</h2>
-<ul>
-<li><strong>Debate &amp; Stress-Test:</strong> Each model sees the previous turns and challenges weak assumptions, trade-offs and edge cases. Ideal for architecture choices (e.g. Postgres vs DynamoDB), business strategy, or contract reviews.</li>
-<li><strong>Parallel Compare:</strong> Ask ChatGPT, Claude, Gemini and Grok the same question side-by-side and compare answers cleanly in one transcript.</li>
-<li><strong>Build &amp; Refine:</strong> Have one AI draft a plan, spec or copy, and let the next AI tighten, expand or polish it across rounds.</li>
-<li><strong>Fact-Check:</strong> Cross-examine claims, calculations and citations across multiple models before you publish or ship.</li>
-</ul>
+<details><summary>Which AI sites can I organize?<svg class="glyph" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12H19M12 5V19"/></svg></summary><p>Save chats from ChatGPT, Claude, Gemini and Grok in shared folders within one browser profile. Perplexity and DeepSeek are optional, read-only connections.</p></details>
 
-<section class="rt-mid" aria-labelledby="rt-mid-h">
-<h2 id="rt-mid-h">Four AIs debating your question — without a monthly AI bill</h2>
-<p class="rt-price">Multi-AI wrapper apps often charge <strong>$20–$40/mo</strong>. ConvoShelf Pro unlocks Multi-AI Roundtable and Cross-AI Handoff forever for <strong>$4.99 one-time</strong>, using the AI tabs you already have.</p>
-<p class="rt-actions"><a class="cta rt-install" data-goatcounter-click="install" data-rt-position="mid" href="https://chromewebstore.google.com/detail/hjlbelfgmmhiimpcppljhlgeeiblakgj?utm_source=convoshelf-site&amp;utm_medium=referral&amp;utm_campaign=ai-roundtable">Add to Chrome — Free</a></p>
-<p class="rt-device">Install on a computer. ConvoShelf runs in desktop Chrome, Edge or Firefox, not on a phone.</p>
-<p class="rt-copy-link"><button type="button" class="button light" data-rt-copy>Copy this page link</button> <a class="button light rt-email" data-goatcounter-click="mobile-email-link" href="mailto:?subject=Install%20ConvoShelf%20on%20desktop&amp;body=Open%20this%20link%20on%20your%20computer%20(Chrome%2C%20Edge%2C%20or%20Firefox)%20to%20install%20ConvoShelf%3A%0A%0AChrome%20Web%20Store%3A%20https%3A%2F%2Fchromewebstore.google.com%2Fdetail%2Fhjlbelfgmmhiimpcppljhlgeeiblakgj%3Futm_source%3Dconvoshelf-site%26utm_medium%3Dmobile_email_self%26utm_campaign%3Dmobile_handoff%0AWebsite%3A%20https%3A%2F%2Fconvoshelf.com%2F">Email me the desktop install link</a> <span class="rt-copy-help">Open it on a computer to install.</span> <span role="status"></span></p>
-<div class="rt-pro-offer"><p><strong><a class="rt-pro-inline" data-rt-position="mid" href="/pro/">ConvoShelf Pro</a>: $4.99 once, no subscription.</strong> Unlimited AI Roundtable sessions and Cross-AI Handoffs, nested subfolders, search filters, and redacted export.</p><a class="button light" data-rt-position="mid" href="/pro/">See Pro, $4.99 once</a></div>
-<p class="rt-stores">Also free on <a data-goatcounter-click="install-edge" href="https://microsoftedge.microsoft.com/addons/detail/convoshelf-folders-sear/fghgkokbjckplpncaocdibflmklkocnj?utm_source=convoshelf-site&amp;utm_medium=referral&amp;utm_campaign=ai-roundtable">Microsoft Edge Add-ons</a> and <a data-goatcounter-click="install-firefox" href="https://addons.mozilla.org/firefox/addon/convoshelf/?utm_source=convoshelf-site&amp;utm_medium=referral&amp;utm_campaign=ai-roundtable">Firefox Add-ons</a>.</p>
-<p class="rt-trust">0 new permissions · No ConvoShelf account · No API keys · Your data stays in your browser by default.</p>
-<p class="rt-note">3-day free trial of Multi-AI Roundtable, then $4.99 one-time.</p>
-</section>
+<details><summary>How do I save my first chat?<svg class="glyph" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12H19M12 5V19"/></svg></summary><p>On a fresh Chrome 2.1.6 install, open an existing ChatGPT or Claude conversation and click “Save this chat”. If you have no folders, ConvoShelf creates “Saved”. Otherwise it uses the first top-level folder. After that, open the launcher and use the + next to a folder.</p></details>
 
-<h2>You stay in full control</h2>
-<ul>
-<li><strong>Manual review by default:</strong> Auto-send is off out of the box so you can inspect every prompt before it goes out — or check <em>Auto-send each turn</em> when you want hands-free rounds.</li>
-<li><strong>Save to Folder:</strong> When the Roundtable finishes, click <strong>Save to Folder</strong> to file the complete multi-AI transcript right into your searchable local ConvoShelf library.</li>
-<li><strong>No API bills, no monthly fees:</strong> Runs on your existing ChatGPT, Claude, Gemini and Grok web tabs. Unlock forever for <strong>$4.99 one-time</strong> after your 3-day free trial.</li>
-</ul>
+<details><summary>Can I search my entire history?<svg class="glyph" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12H19M12 5V19"/></svg></summary><p>Full-text search covers chats you’ve opened, indexed or imported. It doesn’t automatically include every past conversation. You can import ChatGPT, Claude and Grok exports.</p></details>
 
-<h2>Frequently asked questions</h2>
-<details><summary>Can I ask ChatGPT, Claude, Gemini and Grok at once without API keys?</summary><p>Yes. ConvoShelf Multi-AI Roundtable uses the ChatGPT, Claude, Gemini and Grok tabs you are already signed into in Chrome, Edge or Firefox — zero API keys and zero extra browser permissions.</p></details>
-<details><summary>How many rounds can a Roundtable run?</summary><p>You can choose 1, 2 or 3 rounds across 2 to 4 participating AIs, and stop anytime.</p></details>
-<details><summary>What happens to the Roundtable transcript?</summary><p>Every turn appears in the live transcript box inside the side panel. You can save the full transcript directly into any ConvoShelf folder so it stays locally searchable and exportable.</p></details>
-<details><summary>What if I just want to send one existing reply to another AI?</summary><p>Use <a href="/cross-ai-handoff/">Cross-AI Handoff</a> — click <strong>Hand off ↗</strong> on any individual reply to prefill it into another AI with one click.</p></details>
+<details><summary>Where are my chats stored?<svg class="glyph" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12H19M12 5V19"/></svg></summary><p>Chats stay in your browser profile by default. No ConvoShelf account is required, and no ConvoShelf server holds your chats. Optional Pro sync is off by default and shares organization and saved prompts through your browser vendor, never transcripts. License checks go to Polar and the default site-fix check fetches settings.</p></details>
 
-<section class="rt-bottom" aria-labelledby="rt-bottom-h">
-<h2 id="rt-bottom-h">See what ChatGPT, Claude, Gemini and Grok say together</h2>
-<p>Install ConvoShelf free, open the Roundtable tab and start your first debate in under a minute.</p>
-<p class="rt-actions"><a class="cta rt-install" data-goatcounter-click="install" data-rt-position="bottom" href="https://chromewebstore.google.com/detail/hjlbelfgmmhiimpcppljhlgeeiblakgj?utm_source=convoshelf-site&amp;utm_medium=referral&amp;utm_campaign=ai-roundtable">Add to Chrome — Free</a></p>
-<p class="rt-device">Install on a computer. ConvoShelf runs in desktop Chrome, Edge or Firefox, not on a phone.</p>
-<p class="rt-copy-link"><button type="button" class="button light" data-rt-copy>Copy this page link</button> <a class="button light rt-email" data-goatcounter-click="mobile-email-link" href="mailto:?subject=Install%20ConvoShelf%20on%20desktop&amp;body=Open%20this%20link%20on%20your%20computer%20(Chrome%2C%20Edge%2C%20or%20Firefox)%20to%20install%20ConvoShelf%3A%0A%0AChrome%20Web%20Store%3A%20https%3A%2F%2Fchromewebstore.google.com%2Fdetail%2Fhjlbelfgmmhiimpcppljhlgeeiblakgj%3Futm_source%3Dconvoshelf-site%26utm_medium%3Dmobile_email_self%26utm_campaign%3Dmobile_handoff%0AWebsite%3A%20https%3A%2F%2Fconvoshelf.com%2F">Email me the desktop install link</a> <span class="rt-copy-help">Open it on a computer to install.</span> <span role="status"></span></p>
-<div class="rt-pro-offer"><p><strong><a class="rt-pro-inline" data-rt-position="bottom" href="/pro/">ConvoShelf Pro</a>: $4.99 once, no subscription.</strong> Unlimited AI Roundtable sessions and Cross-AI Handoffs, nested subfolders, search filters, and redacted export.</p><a class="button light" data-rt-position="bottom" href="/pro/">See Pro, $4.99 once</a></div>
-<p class="rt-stores">Also free on <a data-goatcounter-click="install-edge" href="https://microsoftedge.microsoft.com/addons/detail/convoshelf-folders-sear/fghgkokbjckplpncaocdibflmklkocnj?utm_source=convoshelf-site&amp;utm_medium=referral&amp;utm_campaign=ai-roundtable">Microsoft Edge Add-ons</a> and <a data-goatcounter-click="install-firefox" href="https://addons.mozilla.org/firefox/addon/convoshelf/?utm_source=convoshelf-site&amp;utm_medium=referral&amp;utm_campaign=ai-roundtable">Firefox Add-ons</a>.</p>
-<p class="rt-trust">0 new permissions · No ConvoShelf account · No API keys · Your data stays in your browser by default.</p>
-<p class="rt-note">3-day free trial of Multi-AI Roundtable.</p>
-</section>
+<details><summary>Does Handoff send my message?<svg class="glyph" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12H19M12 5V19"/></svg></summary><p>Cross-AI Handoff puts the prompt in the target chat for you to review and send. Clipboard copies must be pasted manually.</p></details>
 
-<p style="margin-top:2rem"><a class="text-link" href="/cross-ai-handoff/">Also see: Cross-AI Handoff (ChatGPT ↔ Claude ↔ Gemini ↔ Grok) →</a> &nbsp;·&nbsp; <a class="text-link" href="/pro/">Unlock Pro ($4.99 once) →</a> &nbsp;·&nbsp; <a class="text-link" href="/compare.html">Compare organizers →</a></p>
-</div></main>
-<footer class="site-footer"><div class="foot-inner"><div class="foot-top"><div><a class="brand" href="/"><img alt="" height="32" loading="lazy" src="/icon.png" width="32"/>ConvoShelf</a><p>ConvoShelf (Toolshed) — built and operated by Omni Development Partners, LLC.</p></div><div class="foot-links"><div><h2>Product</h2><a href="/features/">Features</a><a href="/cross-ai-handoff/">Cross-AI Handoff</a><a href="/ai-roundtable/">AI Roundtable</a><a href="/why-convoshelf/">Why ConvoShelf</a><a href="/pro/">Pro</a><a href="/business/">Business</a><a href="/#release">Release notes</a></div><div><h2>Resources</h2><a href="/guides/">Guides</a><a href="/compare.html">Compare</a><a href="/convoshelf-vs-chatfolders/">ConvoShelf vs ChatFolders</a><a href="/faq.html">FAQ</a></div><div><h2>Support</h2><a href="/privacy.html">Privacy</a><a href="mailto:support@convoshelf.com">Email</a><a data-fb-follow="1" data-goatcounter-click="fb-follow-footer" href="https://www.facebook.com/profile.php?id=61595463437096&amp;utm_source=convoshelf&amp;utm_medium=site&amp;utm_campaign=fb-follow-footer" rel="noopener" target="_blank">Follow on Facebook</a><a href="/pt-br/guias/">Português (Brasil)</a></div></div></div><div class="foot-base"><section aria-labelledby="more-ext-heading" class="more-ext"><p class="more-ext-h" id="more-ext-heading">More extensions by us</p><ul><li><a href="https://wafolders.com/?utm_source=convoshelf&amp;utm_medium=cross_promo&amp;utm_campaign=a20_cs_to_wa&amp;utm_content=footer">WA Folders</a>: Folders, search, export and follow-ups for WhatsApp Web. <a aria-label="WA Folders on the Chrome Web Store" class="more-ext-chrome" href="https://chromewebstore.google.com/detail/wa-folders-chat-folders-s/hahfpdlfieloofgjhanljbbnakinfhil?utm_source=convoshelf-site&amp;utm_medium=referral&amp;utm_campaign=ai-roundtable" data-goatcounter-click="xpromo-wafolders">Chrome</a></li><li><a href="https://typedandkept.app/?utm_source=convoshelf&amp;utm_medium=cross_promo&amp;utm_campaign=a20_cs_to_tk&amp;utm_content=footer">Typed &amp; Kept</a>: Recovers text you typed in Chrome forms after a refresh or a closed tab. <a aria-label="Typed &amp; Kept on the Chrome Web Store" class="more-ext-chrome" href="https://chromewebstore.google.com/detail/typed-kept/enjagphffakmfjojhicggegghdpeffhh?utm_source=convoshelf-site&amp;utm_medium=referral&amp;utm_campaign=ai-roundtable" data-goatcounter-click="xpromo-typedandkept">Chrome</a></li></ul></section><p>ConvoShelf (Toolshed) is built and operated by Omni Development Partners, LLC. Not affiliated with OpenAI, Anthropic, Google or xAI. ChatGPT, Claude, Gemini and Grok are trademarks of their owners.</p><p class="footer-legal">Support: <a href="mailto:support@convoshelf.com">support@convoshelf.com</a> · <a href="/terms/">Terms of Service</a> · <a href="/refund-policy/">Refund Policy</a> · <a href="/privacy.html">Privacy</a></p></div></div></footer>
+<details><summary>Is Pro a subscription?<svg class="glyph" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12H19M12 5V19"/></svg></summary><p>No. Pro is $4.99 once for one person. Free has no time limit and includes a 3-day Cross-AI trial.</p></details>
+</div></section>
+<section id="rt-bottom" class="wrap block">
+<h2 id="rt-bottom-h">Try Multi-AI Roundtable free for 3 days.</h2>
+<div class="buylinks"><a class="button arrow" data-install data-goatcounter-click="install" href="https://chromewebstore.google.com/detail/hjlbelfgmmhiimpcppljhlgeeiblakgj?utm_source=convoshelf-site&amp;utm_medium=referral&amp;utm_campaign=ai-roundtable">Add to Chrome</a><a href="/pro/">See Pro · $4.99 once</a></div></section></main>
+
+<footer class="site-footer"><div class="foot-inner"><div class="foot-top"><div><a class="brand" href="/"><img alt="" height="32" loading="lazy" src="/icon.png" width="32"/>ConvoShelf</a><p>ConvoShelf (Toolshed) — built and operated by Omni Development Partners, LLC.</p></div><div class="foot-links"><div>
+<h2>Product</h2><a href="/features/">Features</a><a href="/cross-ai-handoff/">Cross-AI Handoff</a><a href="/ai-roundtable/">AI Roundtable</a><a href="/why-convoshelf/">Why ConvoShelf</a><a href="/pro/">Pro</a><a href="/business/">Business</a><a href="/#release">Release notes</a></div><div>
+<h2>Resources</h2><a href="/guides/">Guides</a><a data-goatcounter-click="free-guide-nav" href="/free/ai-chat-checklist/">Free guide</a><a href="/compare/">Compare</a><a href="/convoshelf-vs-chatfolders/">ConvoShelf vs ChatFolders</a><a href="/faq.html">FAQ</a>
+<details class="footer-seo"><summary>More comparisons</summary><a href="/compare.html">AI chat organizer comparison</a><a href="/chatgpt-folders-extension/">ChatGPT folders extensions compared</a><a href="/chatgpt-folders-firefox-edge/">ChatGPT folders on Firefox and Edge</a></details>
+<details class="footer-seo"><summary>Quick how-to guides</summary><a href="/how-to-organize-chatgpt-chats/">Organize ChatGPT chats into folders</a><a href="/back-up-claude-chats/">Back up and export Claude chats</a><a href="/export-claude-chat/">Export a Claude chat</a><a href="/export-gemini-chat/">Export a Gemini chat</a><a href="/export-chatgpt-conversation/">Export a ChatGPT conversation</a><a href="/delete-grok-chat-history/">Delete or back up Grok chat history</a><a href="/chatgpt-nested-folders/">ChatGPT nested folders</a><a href="/search-chatgpt-and-claude-chats/">Search ChatGPT and Claude chats</a><a href="/delete-multiple-chatgpt-chats/">Delete multiple ChatGPT chats</a></details></div><div>
+<h2>Support</h2><a href="/privacy.html">Privacy</a><a href="mailto:support@convoshelf.com">Email</a><a data-fb-follow="1" data-goatcounter-click="fb-follow-footer" href="https://www.facebook.com/profile.php?id=61595463437096&amp;utm_source=convoshelf&amp;utm_medium=site&amp;utm_campaign=fb-follow-footer" rel="noopener" target="_blank">Follow on Facebook</a><a href="/pt-br/guias/">Português (Brasil)</a></div></div></div><div class="foot-base">
+<section aria-labelledby="more-ext-heading" class="more-ext"><p class="more-ext-h" id="more-ext-heading">More extensions by us</p><ul><li><a href="https://wafolders.com/?utm_source=convoshelf&amp;utm_medium=cross_promo&amp;utm_campaign=a20_cs_to_wa&amp;utm_content=footer">WA Folders</a> — Folders, search, export and follow-ups for WhatsApp Web. <a aria-label="WA Folders on the Chrome Web Store" class="more-ext-chrome" data-goatcounter-click="xpromo-wafolders" href="https://chromewebstore.google.com/detail/wa-folders-chat-folders-s/hahfpdlfieloofgjhanljbbnakinfhil?utm_source=convoshelf-site&amp;utm_medium=referral&amp;utm_campaign=home">Chrome</a></li><li><a href="https://typedandkept.app/?utm_source=convoshelf&amp;utm_medium=cross_promo&amp;utm_campaign=a20_cs_to_tk&amp;utm_content=footer">Typed &amp; Kept</a> — Recovers text you typed in Chrome forms after a refresh or a closed tab. <a aria-label="Typed &amp; Kept on the Chrome Web Store" class="more-ext-chrome" data-goatcounter-click="xpromo-typedandkept" href="https://chromewebstore.google.com/detail/typed-kept/enjagphffakmfjojhicggegghdpeffhh?utm_source=convoshelf-site&amp;utm_medium=referral&amp;utm_campaign=home">Chrome</a></li></ul></section><p>ConvoShelf (Toolshed) is built and operated by Omni Development Partners, LLC. Not affiliated with OpenAI, Anthropic, Google or xAI. ChatGPT, Claude, Gemini and Grok are trademarks of their owners.</p><p class="footer-legal">Support: <a href="mailto:support@convoshelf.com">support@convoshelf.com</a> · <a href="/terms/">Terms of Service</a> · <a href="/refund-policy/">Refund Policy</a> · <a href="/privacy.html">Privacy</a></p>
+<details><summary>Tool directories</summary><a aria-label="ToolPilot" href="https://www.toolpilot.ai/">ToolPilot</a><a href="https://www.1ai.tools/">1ai.tools</a><a href="https://saaslineup.com/product/convoshelf?ref=badge" rel="dofollow">Featured on SaaSLineup</a><a href="https://theaitoolsdir.com/product/convoshelf?ref=badge" rel="dofollow">Featured on TheAIToolsDir</a><a href="https://checked.tools">Listed on Checked</a><a href="https://ranjeetvimal.com/tools/" rel="noopener nofollow" target="_blank">Ranjeet Vimal tools directory</a><a href="https://postmake.io/submit" rel="noopener nofollow" target="_blank">Postmake directory</a><a href="https://www.promptfrenzy.com/directory" rel="noopener" target="_blank" title="PromptFrenzy AI Directory">PromptFrenzy AI Directory</a><a href="https://aitoolsmarketer.com/" rel="nofollow">AI Tools for Marketers</a><a href="https://doforai.tools" rel="nofollow">Doforai</a></details></div></div></footer>
 <script src="/assets/attrib.js?v=20261222" defer></script><script data-goatcounter="https://convoshelf.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>
 (function(){try{
