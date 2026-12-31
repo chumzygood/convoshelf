@@ -116,6 +116,35 @@
   const video = document.querySelector('video[data-video-slot]');
   if (!video) return;
   const choices = all('.playlist button');
+  // The posters include text along the bottom, underneath native controls.
+  // Keep the HTML controls as the fallback when JavaScript is unavailable.
+  const play = document.createElement('button');
+  play.className = 'demo-play';
+  play.type = 'button';
+  video.before(play);
+  function showPlayButton() {
+    video.controls = false;
+    play.setAttribute('aria-label', 'Play ' + video.getAttribute('aria-label'));
+    play.hidden = false;
+  }
+  showPlayButton();
+  play.addEventListener('click', () => {
+    video.play().catch(error => {
+      if (error.name !== 'AbortError') showControls();
+    });
+  });
+  function showControls() {
+    video.controls = true;
+    if (document.activeElement === play) video.focus();
+    play.hidden = true;
+  }
+  video.addEventListener('playing', showControls);
+  function checkOpeningFrame() {
+    if (video.paused && video.currentTime < 1) showPlayButton();
+  }
+  video.addEventListener('pause', checkOpeningFrame);
+  video.addEventListener('seeked', checkOpeningFrame);
+
   function load(button) {
     const slot = button.dataset.videoSlot;
     const [name, caption] = demos[slot];
@@ -138,10 +167,8 @@
     video.setAttribute('aria-label', name);
     video.nextElementSibling.textContent = caption;
     press(choices, button);
+    showPlayButton();
     video.load();
   }
-  choices.forEach(button => {
-    button.addEventListener('click', () => load(button));
-    if (button.dataset.videoSlot === video.dataset.videoSlot && replacements[video.dataset.videoSlot]) load(button);
-  });
+  choices.forEach(button => button.addEventListener('click', () => load(button)));
 })();
